@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "timezone": "Asia/Tokyo",
+  "repos": [
+    {
+      "id": "astromer-v1",
+      "name": "ASTROMER (Python Library)",
+      "slug": "astromer-science/python-library",
+      "category": "astronomy_research",
+      "tags": ["light-curve", "transformer", "astromer", "time-domain"],
+      "notes": "ASTROMER 稳定版 Python 库（arXiv:2205.01677），当前课题核心参考基线"
+    },
+    {
+      "id": "astromer-v2",
+      "name": "ASTROMER 2",
+      "slug": "astromer-science/main-code",
+      "category": "astronomy_research",
+      "tags": ["light-curve", "transformer", "astromer", "cross-survey"],
+      "notes": "ASTROMER 2 主代码仓库（Donoso et al., 2026, arXiv:2502.02717），含可训练 Mask Token、6 层注意力与不确定度加权损失"
+    },
+    {
+      "id": "multiband-astromer",
+      "name": "Multiband ASTROMER",
+      "slug": "astromer-science/multiband-astromer",
+      "category": "astronomy_research",
+      "tags": ["light-curve", "transformer", "multiband", "astromer"],
+      "notes": "ASTROMER 多波段异步观测扩展仓库，适合参考多波段融合输入表示"
+    },
+    {
+      "id": "astra-clr",
+      "name": "Astra-CLR (Training)",
+      "slug": "TorshaMajumder/astra",
+      "category": "astronomy_research",
+      "tags": ["ztf", "light-curve", "transformer", "contrastive", "multiband"],
+      "notes": "Astra-CLR（arXiv:2606.31627），首个纯真实多波段 ZTF 光变曲线自监督对比学习 Transformer"
+    },
+    {
+      "id": "astra-clr-infer",
+      "name": "Astra-CLR (Inference)",
+      "slug": "snad-space/astra-infer",
+      "category": "astronomy_research",
+      "tags": ["ztf", "light-curve", "inference"],
+      "notes": "Astra-CLR 推理配套库（HF 模型：ashrot/astra-clr-base）"
+    },
+    {
+      "id": "starembed",
+      "name": "StarEmbed",
+      "slug": "skai-institute/StarEmbed",
+      "category": "astronomy_research",
+      "tags": ["benchmark", "light-curve", "tsfm", "ood"],
+      "notes": "ICML 2026 变星光变曲线时序基础模型评测基准，含预处理/ASTROMER 对比/OOD 评测"
+    },
+    {
+      "id": "dingo",
+      "name": "Dingo (GW SBI)",
+      "slug": "dingo-gw/dingo",
+      "category": "astronomy_research",
+      "tags": ["gravitational-wave", "sbi", "bayesian", "normalizing-flow"],
+      "notes": "引力波深度学习神经后验估计（NPE）与重要性采样核心框架"
+    },
+    {
+      "id": "dingo-t1",
+      "name": "Dingo-T1",
+      "slug": "dingo-gw/dingo-T1",
+      "category": "astronomy_research",
+      "tags": ["gravitational-wave", "transformer", "sbi"],
+      "notes": "基于 Transformer 的灵活引力波参数估计教程与实现"
+    },
+    {
+      "id": "bilbyflow",
+      "name": "BilbyFlow",
+      "slug": "LiamCPinchbeck/BilbyFlow",
+      "category": "astronomy_research",
+      "tags": ["gravitational-wave", "bilby", "npe", "bayesian"],
+      "notes": "集成于 Bilby 生态的易用引力波神经后验估计框架（arXiv:2609.00766 / ApJS 2026）"
+    },
+    {
+      "id": "ztf-embedding-demo",
+      "name": "ZTF Embedding Explorer",
+      "slug": "emmachickles/ztf-embedding-demo",
+      "category": "astronomy_research",
+      "tags": ["ztf", "light-curve", "transformer", "embedding", "systematics"],
+      "notes": "ZTF 自监督 Transformer 表征交互探索工具，可用于观察物理结构 vs 巡天系统误差"
+    },
+    {
+      "id": "awesome-ai-for-astronomy",
+      "name": "Awesome AI for Astronomy",
+      "slug": "Xin-YuXiao/Awesome-AI-for-Astronomy",
+      "category": "astronomy_research",
+      "tags": ["awesome-list", "astronomy-ai", "papers"],
+      "notes": "天文 AI 论文/软件精选库与 AstroAI Today 每日追踪索引"
+    },
+    {
+      "id": "argus",
+      "name": "Argus",
+      "slug": "Ray-lea/Argus",
+      "category": "github_rust_systems",
+      "tags": ["rust", "gpui", "windows", "task-manager"],
+      "notes": "基于 Rust + GPUI Kit 的现代 Windows 任务管理器"
+    },
+    {
+      "id": "arke",
+      "name": "Arke",
+      "slug": "Koimsurai/Arke",
+      "category": "github_rust_systems",
+      "tags": ["rust", "gpui", "windows", "file-explorer"],
+      "notes": "基于 Rust + GPUI 的高性能 Windows 文件资源管理器"
+    },
+    {
+      "id": "gpui",
+      "name": "GPUI",
+      "slug": "zed-industries/gpui",
+      "category": "github_rust_systems",
+      "tags": ["rust", "gpu", "ui-framework", "zed"],
+      "notes": "Zed 独立拆分出的 GPU 加速 Rust UI 框架（结合即时与保留模式）"
+    },
+    {
+      "id": "asterinas",
+      "name": "Asterinas",
+      "slug": "asterinas/asterinas",
+      "category": "github_rust_systems",
+      "tags": ["rust", "os", "framekernel", "systems"],
+      "notes": "基于 Framekernel 架构的高性能内存安全 Rust 操作系统内核"
+    }
+  ],
+  "paper_watches": [
+    {
+      "id": "contrastive-astromer",
+      "name": "Contrastive Astromer",
+      "arxiv_id": "2611.00150",
+      "category": "astronomy_research",
+      "related_repo": "astromer-science/main-code",
+      "watch_org": "astromer-science",
+      "code_status": "paper_only_watch_for_release",
+      "notes": "基于 ASTROMER 2 编码器的两阶段对比表征学习（arXiv:2611.00150），持续追踪论文版本更新及官方代码发布"
+    },
+    {
+      "id": "falco",
+      "name": "FALCO",
+      "arxiv_id": "2504.20290",
+      "category": "astronomy_research",
+      "related_repo": null,
+      "watch_org": null,
+      "code_status": "paper_only_watch_for_release",
+      "notes": "时域天文光变曲线基础模型 FALCO（arXiv:2504.20290，含耀发识别下游任务），持续追踪论文更新及开源代码发布"
+    }
+  ]
+}
