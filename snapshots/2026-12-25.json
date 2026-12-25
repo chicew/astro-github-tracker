@@ -1,0 +1,1467 @@
+{
+  "schema_version": 1,
+  "date_jst": "2026-12-25",
+  "captured_at_jst": "2026-12-25T12:00:38+09:00",
+  "is_baseline": false,
+  "previous_snapshot_date": "2026-12-24",
+  "previous_deep_dive": {
+    "domain": "systems_framework",
+    "repo": "Ray-lea/Argus",
+    "files": [
+      "crates/argus-core/src/bounded_worker.rs",
+      "crates/argus-core/src/collector.rs"
+    ]
+  },
+  "deep_dive": {
+    "domain": "research_model",
+    "repo": "astromer-science/multiband-astromer",
+    "files": [
+      "src/multiband_astromer/models/multiband_astromer.py",
+      "src/multiband_astromer/layers/mixing.py"
+    ]
+  },
+  "discoveries": [
+    {
+      "section": "A",
+      "type": "paper",
+      "id": "arXiv:2612.25642",
+      "title": "Significance of periodicity in AGN light curves with the Karhunen-Loeve Expansion"
+    },
+    {
+      "section": "A",
+      "type": "paper",
+      "id": "arXiv:2612.39814",
+      "title": "Identifying Subpopulations and Outliers in the GWTC-5.0 Binary Black Hole Merger Population With UMAP"
+    },
+    {
+      "section": "A",
+      "type": "paper",
+      "id": "arXiv:2612.39236",
+      "title": "CAMSPER: a governed agentic AI platform for data-intensive science"
+    },
+    {
+      "section": "A",
+      "type": "paper",
+      "id": "arXiv:2612.20959",
+      "title": "An Accreting 36 Minute White Dwarf--Hot Subdwarf Binary Discovered in a Periodicity Search of 1.64 Billion Gaia Photometric Time Series"
+    },
+    {
+      "section": "A",
+      "type": "paper",
+      "id": "arXiv:2612.40038",
+      "title": "The Ultraviolet Luminosity Function and Cosmic Evolution of Little Red Dots at z~3.0-8.5"
+    },
+    {
+      "section": "B",
+      "type": "repo",
+      "id": "Koimsurai/Arke",
+      "label": "仅看架构思路"
+    },
+    {
+      "section": "B",
+      "type": "repo",
+      "id": "pola-rs/polars",
+      "label": "Python 直接可用"
+    },
+    {
+      "section": "B",
+      "type": "repo",
+      "id": "pydantic/monty",
+      "label": "仅看架构思路"
+    },
+    {
+      "section": "B",
+      "type": "repo",
+      "id": "opengeos/RustGIS",
+      "label": "绿色工具可尝鲜"
+    },
+    {
+      "section": "B",
+      "type": "repo",
+      "id": "BerriAI/litellm",
+      "label": "Python 直接可用"
+    }
+  ],
+  "repos": [
+    {
+      "id": "astromer-v1",
+      "name": "ASTROMER (Python Library)",
+      "slug": "astromer-science/python-library",
+      "url": "https://github.com/astromer-science/python-library",
+      "category": "astronomy_research",
+      "tags": [
+        "light-curve",
+        "transformer",
+        "astromer",
+        "time-domain"
+      ],
+      "notes": "ASTROMER 稳定版 Python 库（arXiv:2205.01677），当前课题核心参考基线",
+      "stars": 3,
+      "forks": 3,
+      "watchers": 0,
+      "description": "Python library including the stable ASTROMER . Contribute to astromer-science/python-library development by creating an account on GitHub.",
+      "latest_release": null,
+      "latest_commit": {
+        "title": "Update ASTROMER.rst",
+        "updated_at": "2023-09-22T23:34:30Z",
+        "author": "ssalazara",
+        "url": "https://github.com/astromer-science/python-library/commit/75262739d71969c813b8bbee75a3f5855b51e020"
+      },
+      "recent_commits": [
+        {
+          "title": "Update ASTROMER.rst",
+          "updated_at": "2023-09-22T23:34:30Z",
+          "author": "ssalazara",
+          "url": "https://github.com/astromer-science/python-library/commit/75262739d71969c813b8bbee75a3f5855b51e020"
+        },
+        {
+          "title": "Update ASTROMER.rst",
+          "updated_at": "2023-09-22T23:32:43Z",
+          "author": "ssalazara",
+          "url": "https://github.com/astromer-science/python-library/commit/0a3f1961058fe60027db160ae7c0159cc60fcfd3"
+        },
+        {
+          "title": "updated",
+          "updated_at": "2023-08-10T03:47:41Z",
+          "author": null,
+          "url": "https://github.com/astromer-science/python-library/commit/5146c065255b2e597e09900ab9172489245ec36e"
+        },
+        {
+          "title": "Merge pull request #10 from astromer-science/new_doc",
+          "updated_at": "2023-08-09T18:21:56Z",
+          "author": "ssalazara",
+          "url": "https://github.com/astromer-science/python-library/commit/5264eb4f26bfa19b9d2dee7e6aa12660880033c9"
+        },
+        {
+          "title": "update version to 0.1.6",
+          "updated_at": "2023-08-09T18:10:58Z",
+          "author": "ssalazara",
+          "url": "https://github.com/astromer-science/python-library/commit/b198b71b0664ca3cea720d13943f49451df7d35b"
+        }
+      ],
+      "fetch_error": null,
+      "diff": {
+        "stars_delta": 0,
+        "forks_delta": 0,
+        "release_changed": false,
+        "previous_release_tag": null,
+        "new_commits": []
+      }
+    },
+    {
+      "id": "astromer-v2",
+      "name": "ASTROMER 2",
+      "slug": "astromer-science/main-code",
+      "url": "https://github.com/astromer-science/main-code",
+      "category": "astronomy_research",
+      "tags": [
+        "light-curve",
+        "transformer",
+        "astromer",
+        "cross-survey"
+      ],
+      "notes": "ASTROMER 2 主代码仓库（Donoso et al., 2026, arXiv:2502.02717），含可训练 Mask Token、6 层注意力与不确定度加权损失",
+      "stars": 11,
+      "forks": 6,
+      "watchers": 0,
+      "description": "Main code of ASTROMER 2 model by Donoso et.al., 2026 - astromer-science/main-code",
+      "latest_release": {
+        "tag": "v1",
+        "published_at": "2025-02-12T20:52:49Z",
+        "url": "https://github.com/astromer-science/main-code/releases/tag/v1.0"
+      },
+      "latest_commit": {
+        "title": "final version 2",
+        "updated_at": "2026-01-12T01:07:56Z",
+        "author": null,
+        "url": "https://github.com/astromer-science/main-code/commit/009634c8479d2f8a59fc85e6a52e59efc369f717"
+      },
+      "recent_commits": [
+        {
+          "title": "final version 2",
+          "updated_at": "2026-01-12T01:07:56Z",
+          "author": null,
+          "url": "https://github.com/astromer-science/main-code/commit/009634c8479d2f8a59fc85e6a52e59efc369f717"
+        },
+        {
+          "title": "docker removed",
+          "updated_at": "2025-02-12T20:56:16Z",
+          "author": null,
+          "url": "https://github.com/astromer-science/main-code/commit/8047742c71977a6a0d0fa25f840fc835f3cd3044"
+        },
+        {
+          "title": "astromer source code v2",
+          "updated_at": "2025-02-12T20:55:14Z",
+          "author": null,
+          "url": "https://github.com/astromer-science/main-code/commit/75d2b1285867edcea6e13791040a6b7570261b7c"
+        },
+        {
+          "title": "first commit",
+          "updated_at": "2022-11-10T23:20:38Z",
+          "author": null,
+          "url": "https://github.com/astromer-science/main-code/commit/3c1fda8de15bb371d7a1a3907d9dd20217dc9bb0"
+        }
+      ],
+      "fetch_error": null,
+      "diff": {
+        "stars_delta": 0,
+        "forks_delta": 0,
+        "release_changed": false,
+        "previous_release_tag": "v1",
+        "new_commits": []
+      }
+    },
+    {
+      "id": "multiband-astromer",
+      "name": "Multiband ASTROMER",
+      "slug": "astromer-science/multiband-astromer",
+      "url": "https://github.com/astromer-science/multiband-astromer",
+      "category": "astronomy_research",
+      "tags": [
+        "light-curve",
+        "transformer",
+        "multiband",
+        "astromer"
+      ],
+      "notes": "ASTROMER 多波段异步观测扩展仓库，适合参考多波段融合输入表示",
+      "stars": 3,
+      "forks": 0,
+      "watchers": 0,
+      "description": "Code repository for the Multiband Astromer project. - astromer-science/multiband-astromer",
+      "latest_release": null,
+      "latest_commit": {
+        "title": "publish",
+        "updated_at": "2026-06-16T13:52:57Z",
+        "author": "gz101",
+        "url": "https://github.com/astromer-science/multiband-astromer/commit/7228548b2548cfcc33aad7ecbacd9e8b74f1bcfb"
+      },
+      "recent_commits": [
+        {
+          "title": "publish",
+          "updated_at": "2026-06-16T13:52:57Z",
+          "author": "gz101",
+          "url": "https://github.com/astromer-science/multiband-astromer/commit/7228548b2548cfcc33aad7ecbacd9e8b74f1bcfb"
+        }
+      ],
+      "fetch_error": null,
+      "diff": {
+        "stars_delta": 0,
+        "forks_delta": 0,
+        "release_changed": false,
+        "previous_release_tag": null,
+        "new_commits": []
+      }
+    },
+    {
+      "id": "astra-clr",
+      "name": "Astra-CLR (Training)",
+      "slug": "TorshaMajumder/astra",
+      "url": "https://github.com/TorshaMajumder/astra",
+      "category": "astronomy_research",
+      "tags": [
+        "ztf",
+        "light-curve",
+        "transformer",
+        "contrastive",
+        "multiband"
+      ],
+      "notes": "Astra-CLR（arXiv:2606.31627），首个纯真实多波段 ZTF 光变曲线自监督对比学习 Transformer",
+      "stars": 3,
+      "forks": 0,
+      "watchers": 3,
+      "description": "An SSL framework for astronomical time-series. Contribute to TorshaMajumder/astra development by creating an account on GitHub.",
+      "latest_release": null,
+      "latest_commit": {
+        "title": "Merge pull request #7 from TorshaMajumder/update-citation",
+        "updated_at": "2026-07-17T07:02:58Z",
+        "author": "TorshaMajumder",
+        "url": "https://github.com/TorshaMajumder/astra/commit/fec7313d9fb551bbdcc7c0bfa8d5d552c498cb93"
+      },
+      "recent_commits": [
+        {
+          "title": "Merge pull request #7 from TorshaMajumder/update-citation",
+          "updated_at": "2026-07-17T07:02:58Z",
+          "author": "TorshaMajumder",
+          "url": "https://github.com/TorshaMajumder/astra/commit/fec7313d9fb551bbdcc7c0bfa8d5d552c498cb93"
+        },
+        {
+          "title": "updated README",
+          "updated_at": "2026-07-17T07:02:17Z",
+          "author": null,
+          "url": "https://github.com/TorshaMajumder/astra/commit/b66b098dd1959a699ffb643b97a57aec73ff7b1f"
+        },
+        {
+          "title": "Merge pull request #6 from TorshaMajumder/update-citation",
+          "updated_at": "2026-07-01T19:47:56Z",
+          "author": "TorshaMajumder",
+          "url": "https://github.com/TorshaMajumder/astra/commit/26f902c4b5c48e2fa521fb215d16e3f64adbe4a5"
+        },
+        {
+          "title": "added paper citation",
+          "updated_at": "2026-07-01T19:47:13Z",
+          "author": null,
+          "url": "https://github.com/TorshaMajumder/astra/commit/5f25c1e0daa562c532996ea63e75d4f2a47779c3"
+        },
+        {
+          "title": "Merge pull request #5 from TorshaMajumder/update-citation",
+          "updated_at": "2026-07-01T19:39:37Z",
+          "author": "TorshaMajumder",
+          "url": "https://github.com/TorshaMajumder/astra/commit/c003b17060dc30133e0fc3ea79a0f209b14d0070"
+        }
+      ],
+      "fetch_error": null,
+      "diff": {
+        "stars_delta": 0,
+        "forks_delta": 0,
+        "release_changed": false,
+        "previous_release_tag": null,
+        "new_commits": []
+      }
+    },
+    {
+      "id": "astra-clr-infer",
+      "name": "Astra-CLR (Inference)",
+      "slug": "snad-space/astra-infer",
+      "url": "https://github.com/snad-space/astra-infer",
+      "category": "astronomy_research",
+      "tags": [
+        "ztf",
+        "light-curve",
+        "inference"
+      ],
+      "notes": "Astra-CLR 推理配套库（HF 模型：ashrot/astra-clr-base）",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "description": "Inference with Astra light curve embedding models. Contribute to snad-space/astra-infer development by creating an account on GitHub.",
+      "latest_release": null,
+      "latest_commit": {
+        "title": "Merge pull request #13 from snad-space/TorshaMajumder-patch-1",
+        "updated_at": "2026-05-30T13:00:55Z",
+        "author": "TorshaMajumder",
+        "url": "https://github.com/snad-space/astra-infer/commit/fee74556ddf404ffb465143578b5b6858a8f3d6c"
+      },
+      "recent_commits": [
+        {
+          "title": "Merge pull request #13 from snad-space/TorshaMajumder-patch-1",
+          "updated_at": "2026-05-30T13:00:55Z",
+          "author": "TorshaMajumder",
+          "url": "https://github.com/snad-space/astra-infer/commit/fee74556ddf404ffb465143578b5b6858a8f3d6c"
+        },
+        {
+          "title": "Updated the readme with all the links.",
+          "updated_at": "2026-05-30T12:56:43Z",
+          "author": "TorshaMajumder",
+          "url": "https://github.com/snad-space/astra-infer/commit/2932289b0fc6d9bb008513de37d54b18261c590b"
+        },
+        {
+          "title": "Merge pull request #12 from snad-space/optional-onnxruntime",
+          "updated_at": "2026-05-06T21:00:23Z",
+          "author": "hombit",
+          "url": "https://github.com/snad-space/astra-infer/commit/2865bf61405aaee702384d669d9273e9e9deab32"
+        },
+        {
+          "title": "Restore ort type annotations via TYPE_CHECKING",
+          "updated_at": "2026-05-06T20:59:31Z",
+          "author": "hombit",
+          "url": "https://github.com/snad-space/astra-infer/commit/868b253276ebb0cb6f5011d2095c0c82996288e2"
+        },
+        {
+          "title": "Make onnxruntime an optional dependency",
+          "updated_at": "2026-05-06T20:57:08Z",
+          "author": "hombit",
+          "url": "https://github.com/snad-space/astra-infer/commit/7f0551e8f6522546a7ebecd058e3ceb7b37fc551"
+        }
+      ],
+      "fetch_error": null,
+      "diff": {
+        "stars_delta": 0,
+        "forks_delta": 0,
+        "release_changed": false,
+        "previous_release_tag": null,
+        "new_commits": []
+      }
+    },
+    {
+      "id": "starembed",
+      "name": "StarEmbed",
+      "slug": "skai-institute/StarEmbed",
+      "url": "https://github.com/skai-institute/StarEmbed",
+      "category": "astronomy_research",
+      "tags": [
+        "benchmark",
+        "light-curve",
+        "tsfm",
+        "ood"
+      ],
+      "notes": "ICML 2026 变星光变曲线时序基础模型评测基准，含预处理/ASTROMER 对比/OOD 评测",
+      "stars": 11,
+      "forks": 2,
+      "watchers": 1,
+      "description": "[ICML 2026] StarEmbed: Benchmarking Time Series Foundation Models on Astronomical Observations of Variable Stars - skai-institute/StarEmbed",
+      "latest_release": null,
+      "latest_commit": {
+        "title": "Fix typo in README.md regarding 'Stars', add StarEmbed Explorer link",
+        "updated_at": "2026-05-27T22:48:35Z",
+        "author": "nabeelre",
+        "url": "https://github.com/skai-institute/StarEmbed/commit/41f6220d9e37203543745cd6c110f1f9ad5635cc"
+      },
+      "recent_commits": [
+        {
+          "title": "Fix typo in README.md regarding 'Stars', add StarEmbed Explorer link",
+          "updated_at": "2026-05-27T22:48:35Z",
+          "author": "nabeelre",
+          "url": "https://github.com/skai-institute/StarEmbed/commit/41f6220d9e37203543745cd6c110f1f9ad5635cc"
+        },
+        {
+          "title": "Revise README for ICML 2026 updates",
+          "updated_at": "2026-05-27T16:57:14Z",
+          "author": "wormyu",
+          "url": "https://github.com/skai-institute/StarEmbed/commit/360e48febb57d52dcff00a418b83e5dba162f772"
+        },
+        {
+          "title": "Merge pull request #1 from hombit/patch-1",
+          "updated_at": "2026-05-20T21:48:14Z",
+          "author": "nabeelre",
+          "url": "https://github.com/skai-institute/StarEmbed/commit/4f178871d615d8566d9ba6616810c0701874a46e"
+        },
+        {
+          "title": "Fix arXiv link",
+          "updated_at": "2026-04-30T14:27:00Z",
+          "author": "hombit",
+          "url": "https://github.com/skai-institute/StarEmbed/commit/5331b9bbbbf79b3d19bd2ddb43316da2bf871920"
+        },
+        {
+          "title": "Add license section to README",
+          "updated_at": "2025-10-07T15:55:27Z",
+          "author": "wormyu",
+          "url": "https://github.com/skai-institute/StarEmbed/commit/0f8153d52196623bfdb2fcfaa2076f5b64fb389b"
+        }
+      ],
+      "fetch_error": null,
+      "diff": {
+        "stars_delta": 0,
+        "forks_delta": 0,
+        "release_changed": false,
+        "previous_release_tag": null,
+        "new_commits": []
+      }
+    },
+    {
+      "id": "dingo",
+      "name": "Dingo (GW SBI)",
+      "slug": "dingo-gw/dingo",
+      "url": "https://github.com/dingo-gw/dingo",
+      "category": "astronomy_research",
+      "tags": [
+        "gravitational-wave",
+        "sbi",
+        "bayesian",
+        "normalizing-flow"
+      ],
+      "notes": "引力波深度学习神经后验估计（NPE）与重要性采样核心框架",
+      "stars": 135,
+      "forks": 53,
+      "watchers": 6,
+      "description": "Dingo: Deep inference for gravitational-wave observations - dingo-gw/dingo",
+      "latest_release": {
+        "tag": "v0.10.7",
+        "published_at": "2026-12-15T17:28:49Z",
+        "url": "https://github.com/dingo-gw/dingo/releases/tag/v0.10.7"
+      },
+      "latest_commit": {
+        "title": "Merge pull request #496 from dingo-gw/fix-chirp-mass-scan-psi",
+        "updated_at": "2026-12-15T17:28:20Z",
+        "author": "stephengreen",
+        "url": "https://github.com/dingo-gw/dingo/commit/b9ba4550ed0f2216a7c03ad4992be4a70ae3fbe8"
+      },
+      "recent_commits": [
+        {
+          "title": "Merge pull request #496 from dingo-gw/fix-chirp-mass-scan-psi",
+          "updated_at": "2026-12-15T17:28:20Z",
+          "author": "stephengreen",
+          "url": "https://github.com/dingo-gw/dingo/commit/b9ba4550ed0f2216a7c03ad4992be4a70ae3fbe8"
+        },
+        {
+          "title": "Scan: inline the psi average; test the scan on a psi-free network",
+          "updated_at": "2026-12-15T08:35:52Z",
+          "author": "nihargupte-ph",
+          "url": "https://github.com/dingo-gw/dingo/commit/47432d3cedf0af546bafa7958edcff5874e6d630"
+        },
+        {
+          "title": "Chirp-mass scan: marginalize over psi for psi-marginalized networks",
+          "updated_at": "2026-12-14T17:33:34Z",
+          "author": "nihargupte-ph",
+          "url": "https://github.com/dingo-gw/dingo/commit/947cf526f74d72fbe365ebfe435192b7e963233f"
+        },
+        {
+          "title": "Merge pull request #484 from dingo-gw/distance-pin-from-prior",
+          "updated_at": "2026-12-14T13:32:24Z",
+          "author": "stephengreen",
+          "url": "https://github.com/dingo-gw/dingo/commit/86a18c198a978062b2818f460af11c9783949d43"
+        },
+        {
+          "title": "Asimov: test that a stored pin of the bound is replaced",
+          "updated_at": "2026-12-14T13:19:32Z",
+          "author": "stephengreen",
+          "url": "https://github.com/dingo-gw/dingo/commit/046c6bcce14f12155f904ccf4809bd19e3be19ca"
+        }
+      ],
+      "fetch_error": null,
+      "diff": {
+        "stars_delta": 0,
+        "forks_delta": 0,
+        "release_changed": false,
+        "previous_release_tag": "v0.10.7",
+        "new_commits": []
+      }
+    },
+    {
+      "id": "dingo-t1",
+      "name": "Dingo-T1",
+      "slug": "dingo-gw/dingo-T1",
+      "url": "https://github.com/dingo-gw/dingo-T1",
+      "category": "astronomy_research",
+      "tags": [
+        "gravitational-wave",
+        "transformer",
+        "sbi"
+      ],
+      "notes": "基于 Transformer 的灵活引力波参数估计教程与实现",
+      "stars": 17,
+      "forks": 1,
+      "watchers": 1,
+      "description": "Tutorial for paper \"Flexible Gravitational-Wave Parameter Estimation with Transformers\" - dingo-gw/dingo-T1",
+      "latest_release": null,
+      "latest_commit": {
+        "title": "Include DOI",
+        "updated_at": "2026-06-24T08:44:36Z",
+        "author": "annalena-k",
+        "url": "https://github.com/dingo-gw/dingo-T1/commit/6c4a33e3c69e18790790a2dfe73b89b817d79d06"
+      },
+      "recent_commits": [
+        {
+          "title": "Include DOI",
+          "updated_at": "2026-06-24T08:44:36Z",
+          "author": "annalena-k",
+          "url": "https://github.com/dingo-gw/dingo-T1/commit/6c4a33e3c69e18790790a2dfe73b89b817d79d06"
+        },
+        {
+          "title": "Remove Colab link",
+          "updated_at": "2025-12-04T16:09:35Z",
+          "author": "annalena-k",
+          "url": "https://github.com/dingo-gw/dingo-T1/commit/f07e4d959138fe363552b7e513d769ce2dfa49aa"
+        },
+        {
+          "title": "Update notebook for Google Colab",
+          "updated_at": "2025-12-04T11:04:40Z",
+          "author": "annalena-k",
+          "url": "https://github.com/dingo-gw/dingo-T1/commit/d1d312d6374d7931034a25235d75058d8d59a0db"
+        },
+        {
+          "title": "Experiment with fixed width",
+          "updated_at": "2025-12-03T10:45:49Z",
+          "author": "annalena-k",
+          "url": "https://github.com/dingo-gw/dingo-T1/commit/bb8c39e0a0c1b20ed2404e2c9d52b163f70ce052"
+        },
+        {
+          "title": "Include poster in Readme",
+          "updated_at": "2025-12-03T10:34:27Z",
+          "author": "annalena-k",
+          "url": "https://github.com/dingo-gw/dingo-T1/commit/c9300139b2f6657c25d6c657e1dec4c038e148be"
+        }
+      ],
+      "fetch_error": null,
+      "diff": {
+        "stars_delta": 0,
+        "forks_delta": 0,
+        "release_changed": false,
+        "previous_release_tag": null,
+        "new_commits": []
+      }
+    },
+    {
+      "id": "bilbyflow",
+      "name": "BilbyFlow",
+      "slug": "LiamCPinchbeck/BilbyFlow",
+      "url": "https://github.com/LiamCPinchbeck/BilbyFlow",
+      "category": "astronomy_research",
+      "tags": [
+        "gravitational-wave",
+        "bilby",
+        "npe",
+        "bayesian"
+      ],
+      "notes": "集成于 Bilby 生态的易用引力波神经后验估计框架（arXiv:2609.00766 / ApJS 2026）",
+      "stars": 3,
+      "forks": 0,
+      "watchers": 0,
+      "description": "A fast and efficient package built with Bilby design principles for gravitational wave neural posterior estimation - LiamCPinchbeck/BilbyFlow",
+      "latest_release": null,
+      "latest_commit": {
+        "title": "Uploading another cli script for downloading event data",
+        "updated_at": "2026-12-01T02:36:10Z",
+        "author": "LiamCPinchbeck",
+        "url": "https://github.com/LiamCPinchbeck/BilbyFlow/commit/1fde127d8276be333b2533526e9f793d6265b434"
+      },
+      "recent_commits": [
+        {
+          "title": "Uploading another cli script for downloading event data",
+          "updated_at": "2026-12-01T02:36:10Z",
+          "author": "LiamCPinchbeck",
+          "url": "https://github.com/LiamCPinchbeck/BilbyFlow/commit/1fde127d8276be333b2533526e9f793d6265b434"
+        },
+        {
+          "title": "Tidying up the legacy loader",
+          "updated_at": "2026-11-30T03:35:50Z",
+          "author": "LiamCPinchbeck",
+          "url": "https://github.com/LiamCPinchbeck/BilbyFlow/commit/861541eb5364387ae0f54fd0049616570012ae4a"
+        },
+        {
+          "title": "Add backward-compatible loader for the original paper model",
+          "updated_at": "2026-11-30T03:26:06Z",
+          "author": "LiamCPinchbeck",
+          "url": "https://github.com/LiamCPinchbeck/BilbyFlow/commit/1ee302b4f76d165803e9af6c0c232ed0e72494f0"
+        },
+        {
+          "title": "Adding gwosc and gwpy to required install packages in pyproject",
+          "updated_at": "2026-08-26T02:52:12Z",
+          "author": "LiamCPinchbeck",
+          "url": "https://github.com/LiamCPinchbeck/BilbyFlow/commit/ba603c3b72e0abb265175772f04621a827ea5e73"
+        },
+        {
+          "title": "Adding some extra instructions in case off-segment noise download fails",
+          "updated_at": "2026-08-26T02:47:48Z",
+          "author": "LiamCPinchbeck",
+          "url": "https://github.com/LiamCPinchbeck/BilbyFlow/commit/26e24efd0ad1edc6e9206c03fdf6bfc887f95a69"
+        }
+      ],
+      "fetch_error": null,
+      "diff": {
+        "stars_delta": 0,
+        "forks_delta": 0,
+        "release_changed": false,
+        "previous_release_tag": null,
+        "new_commits": []
+      }
+    },
+    {
+      "id": "ztf-embedding-demo",
+      "name": "ZTF Embedding Explorer",
+      "slug": "emmachickles/ztf-embedding-demo",
+      "url": "https://github.com/emmachickles/ztf-embedding-demo",
+      "category": "astronomy_research",
+      "tags": [
+        "ztf",
+        "light-curve",
+        "transformer",
+        "embedding",
+        "systematics"
+      ],
+      "notes": "ZTF 自监督 Transformer 表征交互探索工具，可用于观察物理结构 vs 巡天系统误差",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "description": "Interactive in-browser demo of self-supervised transformer embeddings of ZTF periodic-variable light curves - emmachickles/ztf-embedding-demo",
+      "latest_release": {
+        "tag": "demo-v2026-05-01: Demo state at 2026-05-01 — pre-talk checkpoint",
+        "published_at": "2026-05-01T15:47:37Z",
+        "url": "https://github.com/emmachickles/ztf-embedding-demo/releases/tag/demo-v2026-05-01"
+      },
+      "latest_commit": {
+        "title": "Use the shared kit from emmachickles.github.io on every page",
+        "updated_at": "2026-12-23T17:35:16Z",
+        "author": "emmachickles",
+        "url": "https://github.com/emmachickles/ztf-embedding-demo/commit/0077bbed3a96ca2477734ee39f0f9ec945e71996"
+      },
+      "recent_commits": [
+        {
+          "title": "Use the shared kit from emmachickles.github.io on every page",
+          "updated_at": "2026-12-23T17:35:16Z",
+          "author": "emmachickles",
+          "url": "https://github.com/emmachickles/ztf-embedding-demo/commit/0077bbed3a96ca2477734ee39f0f9ec945e71996"
+        },
+        {
+          "title": "Ch.2: add validated periodogram-input rung (rho_within=0.27)",
+          "updated_at": "2026-07-01T04:34:28Z",
+          "author": "emmachickles",
+          "url": "https://github.com/emmachickles/ztf-embedding-demo/commit/61bb64c7d2574b028700a7e08e5e41d31ab0b9b0"
+        },
+        {
+          "title": "Chapter 1 (The Diagnostic): R² vs ρ_within per encoder",
+          "updated_at": "2026-06-20T21:18:36Z",
+          "author": "emmachickles",
+          "url": "https://github.com/emmachickles/ztf-embedding-demo/commit/8fa05bc0bac72506c7a122bfc080e27518faa4e0"
+        },
+        {
+          "title": "Demo series: landing hub + Chapter 2 (Externalization Ladder)",
+          "updated_at": "2026-06-20T21:16:10Z",
+          "author": "emmachickles",
+          "url": "https://github.com/emmachickles/ztf-embedding-demo/commit/5eb86afda48076e6deabad166d7340868d3de2c1"
+        },
+        {
+          "title": "Anomaly Lab tab: global + per-group local outliers",
+          "updated_at": "2026-06-18T21:05:45Z",
+          "author": "emmachickles",
+          "url": "https://github.com/emmachickles/ztf-embedding-demo/commit/23742098a3cac8f668d0552e228a84599a6249e5"
+        }
+      ],
+      "fetch_error": null,
+      "diff": {
+        "stars_delta": 0,
+        "forks_delta": 0,
+        "release_changed": false,
+        "previous_release_tag": "demo-v2026-05-01: Demo state at 2026-05-01 — pre-talk checkpoint",
+        "new_commits": []
+      }
+    },
+    {
+      "id": "awesome-ai-for-astronomy",
+      "name": "Awesome AI for Astronomy",
+      "slug": "Xin-YuXiao/Awesome-AI-for-Astronomy",
+      "url": "https://github.com/Xin-YuXiao/Awesome-AI-for-Astronomy",
+      "category": "astronomy_research",
+      "tags": [
+        "awesome-list",
+        "astronomy-ai",
+        "papers"
+      ],
+      "notes": "天文 AI 论文/软件精选库与 AstroAI Today 每日追踪索引",
+      "stars": 437,
+      "forks": 13,
+      "watchers": 0,
+      "description": "A curated list of papers for AI in Astronomy & Astrophysics. - Xin-YuXiao/Awesome-AI-for-Astronomy",
+      "latest_release": {
+        "tag": "v1.0.0",
+        "published_at": "2026-11-11T10:12:55Z",
+        "url": "https://github.com/Xin-YuXiao/Awesome-AI-for-Astronomy/releases/tag/v1.0.0"
+      },
+      "latest_commit": {
+        "title": "AstroAI Today: 2026-12-25",
+        "updated_at": "2026-12-25T02:26:01Z",
+        "author": "github-actions",
+        "url": "https://github.com/Xin-YuXiao/Awesome-AI-for-Astronomy/commit/42fa93abf35a70ba4b9fe8ae2636dbe35a6d5eff"
+      },
+      "recent_commits": [
+        {
+          "title": "AstroAI Today: 2026-12-25",
+          "updated_at": "2026-12-25T02:26:01Z",
+          "author": "github-actions",
+          "url": "https://github.com/Xin-YuXiao/Awesome-AI-for-Astronomy/commit/42fa93abf35a70ba4b9fe8ae2636dbe35a6d5eff"
+        },
+        {
+          "title": "AstroAI Today: 2026-12-24",
+          "updated_at": "2026-12-24T16:23:14Z",
+          "author": "github-actions",
+          "url": "https://github.com/Xin-YuXiao/Awesome-AI-for-Astronomy/commit/e46a2b3f6f3a5a561130604663ab3bd019599854"
+        },
+        {
+          "title": "AstroAI Today: 2026-12-24",
+          "updated_at": "2026-12-24T08:42:54Z",
+          "author": "github-actions",
+          "url": "https://github.com/Xin-YuXiao/Awesome-AI-for-Astronomy/commit/b5fbacc37ceb1b77d82fb8b5434b9ef8f27327d9"
+        },
+        {
+          "title": "AstroAI Today: 2026-12-23",
+          "updated_at": "2026-12-23T14:51:28Z",
+          "author": "github-actions",
+          "url": "https://github.com/Xin-YuXiao/Awesome-AI-for-Astronomy/commit/03611656f684a9bc2d0dc9fb5158f97135a22278"
+        },
+        {
+          "title": "AstroAI Today: 2026-12-23",
+          "updated_at": "2026-12-23T07:06:39Z",
+          "author": "github-actions",
+          "url": "https://github.com/Xin-YuXiao/Awesome-AI-for-Astronomy/commit/54dd82cd168f3b65a4b023bbeda48aa9a52356a3"
+        }
+      ],
+      "fetch_error": null,
+      "diff": {
+        "stars_delta": 0,
+        "forks_delta": 0,
+        "release_changed": false,
+        "previous_release_tag": "v1.0.0",
+        "new_commits": [
+          {
+            "title": "AstroAI Today: 2026-12-25",
+            "updated_at": "2026-12-25T02:26:01Z",
+            "author": "github-actions",
+            "url": "https://github.com/Xin-YuXiao/Awesome-AI-for-Astronomy/commit/42fa93abf35a70ba4b9fe8ae2636dbe35a6d5eff"
+          },
+          {
+            "title": "AstroAI Today: 2026-12-24",
+            "updated_at": "2026-12-24T16:23:14Z",
+            "author": "github-actions",
+            "url": "https://github.com/Xin-YuXiao/Awesome-AI-for-Astronomy/commit/e46a2b3f6f3a5a561130604663ab3bd019599854"
+          },
+          {
+            "title": "AstroAI Today: 2026-12-24",
+            "updated_at": "2026-12-24T08:42:54Z",
+            "author": "github-actions",
+            "url": "https://github.com/Xin-YuXiao/Awesome-AI-for-Astronomy/commit/b5fbacc37ceb1b77d82fb8b5434b9ef8f27327d9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "argus",
+      "name": "Argus",
+      "slug": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "category": "github_rust_systems",
+      "tags": [
+        "rust",
+        "gpui",
+        "windows",
+        "task-manager"
+      ],
+      "notes": "基于 Rust + GPUI Kit 的现代 Windows 任务管理器",
+      "stars": 36267,
+      "forks": 1180,
+      "watchers": 63,
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. - Ray-lea/Argus",
+      "latest_release": {
+        "tag": "Argus v0.9.2",
+        "published_at": "2026-12-21T16:51:43Z",
+        "url": "https://github.com/Ray-lea/Argus/releases/tag/v0.9.2"
+      },
+      "latest_commit": {
+        "title": "docs: 说明 README 只为界面支持的语言提供",
+        "updated_at": "2026-12-25T02:51:07Z",
+        "author": "Ray-lea",
+        "url": "https://github.com/Ray-lea/Argus/commit/d0b2cde1e01593b53fc82116d837f223a056379c"
+      },
+      "recent_commits": [
+        {
+          "title": "docs: 说明 README 只为界面支持的语言提供",
+          "updated_at": "2026-12-25T02:51:07Z",
+          "author": "Ray-lea",
+          "url": "https://github.com/Ray-lea/Argus/commit/d0b2cde1e01593b53fc82116d837f223a056379c"
+        },
+        {
+          "title": "refactor: 测试模块移到文件末尾并去掉多余的借用，通过 Rust 1.101 的 Clippy 检查",
+          "updated_at": "2026-12-25T02:39:04Z",
+          "author": "Ray-lea",
+          "url": "https://github.com/Ray-lea/Argus/commit/7da04ac50486a830c78751cd2f25038de058c38c"
+        },
+        {
+          "title": "fix(ui): 修复切换分辨率或缩放比例后桌面监控可能一直显示不全的问题",
+          "updated_at": "2026-12-24T22:07:39Z",
+          "author": "Ray-lea",
+          "url": "https://github.com/Ray-lea/Argus/commit/d9501ceca8473b39d0f967ef01b3d4c6ba438895"
+        },
+        {
+          "title": "fix(core): 修复文件对话框偶尔不显示且主窗口无法操作的问题",
+          "updated_at": "2026-12-24T21:36:49Z",
+          "author": "s2005",
+          "url": "https://github.com/Ray-lea/Argus/commit/9482f3cbe5e85b38e3ac3e73f43d7dcd568e2fdf"
+        },
+        {
+          "title": "build: 缓存预览统计 Argus 自身的历史产物，暂不移除",
+          "updated_at": "2026-12-24T21:23:09Z",
+          "author": "Ray-lea",
+          "url": "https://github.com/Ray-lea/Argus/commit/35cc0e3a20f23e90a17f9169a6bc6ddc4b197b69"
+        }
+      ],
+      "fetch_error": null,
+      "diff": {
+        "stars_delta": 1436,
+        "forks_delta": 44,
+        "release_changed": false,
+        "previous_release_tag": "Argus v0.9.2",
+        "new_commits": [
+          {
+            "title": "docs: 说明 README 只为界面支持的语言提供",
+            "updated_at": "2026-12-25T02:51:07Z",
+            "author": "Ray-lea",
+            "url": "https://github.com/Ray-lea/Argus/commit/d0b2cde1e01593b53fc82116d837f223a056379c"
+          },
+          {
+            "title": "refactor: 测试模块移到文件末尾并去掉多余的借用，通过 Rust 1.101 的 Clippy 检查",
+            "updated_at": "2026-12-25T02:39:04Z",
+            "author": "Ray-lea",
+            "url": "https://github.com/Ray-lea/Argus/commit/7da04ac50486a830c78751cd2f25038de058c38c"
+          },
+          {
+            "title": "fix(ui): 修复切换分辨率或缩放比例后桌面监控可能一直显示不全的问题",
+            "updated_at": "2026-12-24T22:07:39Z",
+            "author": "Ray-lea",
+            "url": "https://github.com/Ray-lea/Argus/commit/d9501ceca8473b39d0f967ef01b3d4c6ba438895"
+          },
+          {
+            "title": "fix(core): 修复文件对话框偶尔不显示且主窗口无法操作的问题",
+            "updated_at": "2026-12-24T21:36:49Z",
+            "author": "s2005",
+            "url": "https://github.com/Ray-lea/Argus/commit/9482f3cbe5e85b38e3ac3e73f43d7dcd568e2fdf"
+          },
+          {
+            "title": "build: 缓存预览统计 Argus 自身的历史产物，暂不移除",
+            "updated_at": "2026-12-24T21:23:09Z",
+            "author": "Ray-lea",
+            "url": "https://github.com/Ray-lea/Argus/commit/35cc0e3a20f23e90a17f9169a6bc6ddc4b197b69"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arke",
+      "name": "Arke",
+      "slug": "Koimsurai/Arke",
+      "url": "https://github.com/Koimsurai/Arke",
+      "category": "github_rust_systems",
+      "tags": [
+        "rust",
+        "gpui",
+        "windows",
+        "file-explorer"
+      ],
+      "notes": "基于 Rust + GPUI 的高性能 Windows 文件资源管理器",
+      "stars": 26315,
+      "forks": 1052,
+      "watchers": 70,
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI. - Koimsurai/Arke",
+      "latest_release": {
+        "tag": "Arke 0.15.0",
+        "published_at": "2026-12-24T08:34:24Z",
+        "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.15.0"
+      },
+      "latest_commit": {
+        "title": "chore(release): 0.15.0 (#2787)",
+        "updated_at": "2026-12-24T08:04:33Z",
+        "author": "Koimsurai",
+        "url": "https://github.com/Koimsurai/Arke/commit/b5cf70eb8de11f808218fb048af3ad75736f0d2c"
+      },
+      "recent_commits": [
+        {
+          "title": "chore(release): 0.15.0 (#2787)",
+          "updated_at": "2026-12-24T08:04:33Z",
+          "author": "Koimsurai",
+          "url": "https://github.com/Koimsurai/Arke/commit/b5cf70eb8de11f808218fb048af3ad75736f0d2c"
+        },
+        {
+          "title": "Merge pull request #2552 from Koimsurai/integ/0.15",
+          "updated_at": "2026-12-24T07:32:53Z",
+          "author": "Koimsurai",
+          "url": "https://github.com/Koimsurai/Arke/commit/4961d23cac1ed59820f1f048b00741b45ee37f74"
+        },
+        {
+          "title": "test(update): leave out pictures that no release has built in",
+          "updated_at": "2026-12-24T07:02:43Z",
+          "author": "Koimsurai",
+          "url": "https://github.com/Koimsurai/Arke/commit/17b1ab62bd5247c3574046c47e4d283aae18b5a5"
+        },
+        {
+          "title": "feat(views): check what is unchanged, mark projects and submodules",
+          "updated_at": "2026-12-24T06:13:20Z",
+          "author": "Koimsurai",
+          "url": "https://github.com/Koimsurai/Arke/commit/9e659a6ba0186686b634af9c26588ba1da84bc7d"
+        },
+        {
+          "title": "fix(shortcuts): name Ctrl+T as the \"+\" button does",
+          "updated_at": "2026-12-24T03:28:17Z",
+          "author": "Koimsurai",
+          "url": "https://github.com/Koimsurai/Arke/commit/ef56faa69d3077b5d2cfaf13167840d11d23917d"
+        }
+      ],
+      "fetch_error": null,
+      "diff": {
+        "stars_delta": 974,
+        "forks_delta": 46,
+        "release_changed": true,
+        "previous_release_tag": "Arke 0.15.0-rc.1",
+        "new_commits": [
+          {
+            "title": "chore(release): 0.15.0 (#2787)",
+            "updated_at": "2026-12-24T08:04:33Z",
+            "author": "Koimsurai",
+            "url": "https://github.com/Koimsurai/Arke/commit/b5cf70eb8de11f808218fb048af3ad75736f0d2c"
+          },
+          {
+            "title": "Merge pull request #2552 from Koimsurai/integ/0.15",
+            "updated_at": "2026-12-24T07:32:53Z",
+            "author": "Koimsurai",
+            "url": "https://github.com/Koimsurai/Arke/commit/4961d23cac1ed59820f1f048b00741b45ee37f74"
+          },
+          {
+            "title": "test(update): leave out pictures that no release has built in",
+            "updated_at": "2026-12-24T07:02:43Z",
+            "author": "Koimsurai",
+            "url": "https://github.com/Koimsurai/Arke/commit/17b1ab62bd5247c3574046c47e4d283aae18b5a5"
+          },
+          {
+            "title": "feat(views): check what is unchanged, mark projects and submodules",
+            "updated_at": "2026-12-24T06:13:20Z",
+            "author": "Koimsurai",
+            "url": "https://github.com/Koimsurai/Arke/commit/9e659a6ba0186686b634af9c26588ba1da84bc7d"
+          },
+          {
+            "title": "fix(shortcuts): name Ctrl+T as the \"+\" button does",
+            "updated_at": "2026-12-24T03:28:17Z",
+            "author": "Koimsurai",
+            "url": "https://github.com/Koimsurai/Arke/commit/ef56faa69d3077b5d2cfaf13167840d11d23917d"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gpui",
+      "name": "GPUI",
+      "slug": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "category": "github_rust_systems",
+      "tags": [
+        "rust",
+        "gpu",
+        "ui-framework",
+        "zed"
+      ],
+      "notes": "Zed 独立拆分出的 GPU 加速 Rust UI 框架（结合即时与保留模式）",
+      "stars": 8755,
+      "forks": 554,
+      "watchers": 35,
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 - zed-industries/gpui",
+      "latest_release": {
+        "tag": "GPUI Precompiled Metal Shaders (d745e2f8fb7d)",
+        "published_at": "2026-12-18T16:41:17Z",
+        "url": "https://github.com/zed-industries/gpui/releases/tag/shaders-metal-d745e2f8fb7d"
+      },
+      "latest_commit": {
+        "title": "gpui_platform_web: Draw more joined emoji and full-width text with th…",
+        "updated_at": "2026-12-24T10:48:59Z",
+        "author": "kremnyi",
+        "url": "https://github.com/zed-industries/gpui/commit/cdd4e3f8a47e338e8a0f0142f8072668e9612cc6"
+      },
+      "recent_commits": [
+        {
+          "title": "gpui_platform_web: Draw more joined emoji and full-width text with th…",
+          "updated_at": "2026-12-24T10:48:59Z",
+          "author": "kremnyi",
+          "url": "https://github.com/zed-industries/gpui/commit/cdd4e3f8a47e338e8a0f0142f8072668e9612cc6"
+        },
+        {
+          "title": "gpui_platform: Use the real text system in headless Linux apps with `…",
+          "updated_at": "2026-12-24T10:18:56Z",
+          "author": "Veykril",
+          "url": "https://github.com/zed-industries/gpui/commit/d2e837568ce65652687563f2d8ceaca610db5200"
+        },
+        {
+          "title": "gpui: Deprecate driving the test scheduler through `BackgroundExecuto…",
+          "updated_at": "2026-12-24T10:14:45Z",
+          "author": "Veykril",
+          "url": "https://github.com/zed-industries/gpui/commit/2769a90ba67e557db07d3a8764602b65e9e83aef"
+        },
+        {
+          "title": "gpui_platform_windows: Handle `ImmGetCompositionStringW` errors while…",
+          "updated_at": "2026-12-24T10:05:52Z",
+          "author": "cameronaaron",
+          "url": "https://github.com/zed-industries/gpui/commit/7e1c85da1f4d3897a1ccba1d0c3b138943f1a87f"
+        },
+        {
+          "title": "gpui_platform_macos: Keep high-contrast appearances light or dark (#818)",
+          "updated_at": "2026-12-24T10:05:05Z",
+          "author": "Metalnib",
+          "url": "https://github.com/zed-industries/gpui/commit/e173ff5751667e928f4f7a959f708b48b6ec57da"
+        }
+      ],
+      "fetch_error": null,
+      "diff": {
+        "stars_delta": 124,
+        "forks_delta": 30,
+        "release_changed": false,
+        "previous_release_tag": "GPUI Precompiled Metal Shaders (d745e2f8fb7d)",
+        "new_commits": [
+          {
+            "title": "gpui_platform_web: Draw more joined emoji and full-width text with th…",
+            "updated_at": "2026-12-24T10:48:59Z",
+            "author": "kremnyi",
+            "url": "https://github.com/zed-industries/gpui/commit/cdd4e3f8a47e338e8a0f0142f8072668e9612cc6"
+          },
+          {
+            "title": "gpui_platform: Use the real text system in headless Linux apps with `…",
+            "updated_at": "2026-12-24T10:18:56Z",
+            "author": "Veykril",
+            "url": "https://github.com/zed-industries/gpui/commit/d2e837568ce65652687563f2d8ceaca610db5200"
+          },
+          {
+            "title": "gpui: Deprecate driving the test scheduler through `BackgroundExecuto…",
+            "updated_at": "2026-12-24T10:14:45Z",
+            "author": "Veykril",
+            "url": "https://github.com/zed-industries/gpui/commit/2769a90ba67e557db07d3a8764602b65e9e83aef"
+          },
+          {
+            "title": "gpui_platform_windows: Handle `ImmGetCompositionStringW` errors while…",
+            "updated_at": "2026-12-24T10:05:52Z",
+            "author": "cameronaaron",
+            "url": "https://github.com/zed-industries/gpui/commit/7e1c85da1f4d3897a1ccba1d0c3b138943f1a87f"
+          },
+          {
+            "title": "gpui_platform_macos: Keep high-contrast appearances light or dark (#818)",
+            "updated_at": "2026-12-24T10:05:05Z",
+            "author": "Metalnib",
+            "url": "https://github.com/zed-industries/gpui/commit/e173ff5751667e928f4f7a959f708b48b6ec57da"
+          }
+        ]
+      }
+    },
+    {
+      "id": "asterinas",
+      "name": "Asterinas",
+      "slug": "asterinas/asterinas",
+      "url": "https://github.com/asterinas/asterinas",
+      "category": "github_rust_systems",
+      "tags": [
+        "rust",
+        "os",
+        "framekernel",
+        "systems"
+      ],
+      "notes": "基于 Framekernel 架构的高性能内存安全 Rust 操作系统内核",
+      "stars": 5233,
+      "forks": 473,
+      "watchers": 27,
+      "description": "Asterinas aims to be a production-grade Linux alternative—memory safe, high-performance, and more. - asterinas/asterinas",
+      "latest_release": {
+        "tag": "v0.19.0",
+        "published_at": "2026-10-14T06:05:17Z",
+        "url": "https://github.com/asterinas/asterinas/releases/tag/v0.19.0"
+      },
+      "latest_commit": {
+        "title": "Mount `/root/.cache/nix` as a BuildKit cache in Docker builds",
+        "updated_at": "2026-12-23T11:25:28Z",
+        "author": "chinrw",
+        "url": "https://github.com/asterinas/asterinas/commit/2a18de486f6d30b05f9d6a6cd2d284f21d7ebc17"
+      },
+      "recent_commits": [
+        {
+          "title": "Mount `/root/.cache/nix` as a BuildKit cache in Docker builds",
+          "updated_at": "2026-12-23T11:25:28Z",
+          "author": "chinrw",
+          "url": "https://github.com/asterinas/asterinas/commit/2a18de486f6d30b05f9d6a6cd2d284f21d7ebc17"
+        },
+        {
+          "title": "Remove `nix-channel` from development Docker images",
+          "updated_at": "2026-12-23T11:25:28Z",
+          "author": "chinrw",
+          "url": "https://github.com/asterinas/asterinas/commit/884f1d2b5577c3e2ab350fc1fad631c438994866"
+        },
+        {
+          "title": "Pass pinned `nixpkgs` channel in `aster-nixos-install`",
+          "updated_at": "2026-12-23T11:25:28Z",
+          "author": "chinrw",
+          "url": "https://github.com/asterinas/asterinas/commit/8bf98d7442914161561a9f67f46642134925aa7d"
+        },
+        {
+          "title": "Honor `riscv_sv39_mode` on all RISC-V harts",
+          "updated_at": "2026-12-23T10:32:33Z",
+          "author": "TankTechnology",
+          "url": "https://github.com/asterinas/asterinas/commit/2bb72d5e4f3599788d829523cba738e8d180582f"
+        },
+        {
+          "title": "Validate EXT4 extent addresses without taking allocation locks",
+          "updated_at": "2026-12-23T10:29:41Z",
+          "author": "cocopork",
+          "url": "https://github.com/asterinas/asterinas/commit/bcfa48431c18915e40f24bee52402ac2c692b3b6"
+        }
+      ],
+      "fetch_error": null,
+      "diff": {
+        "stars_delta": 1,
+        "forks_delta": 1,
+        "release_changed": false,
+        "previous_release_tag": "v0.19.0",
+        "new_commits": []
+      }
+    }
+  ],
+  "papers": [
+    {
+      "id": "contrastive-astromer",
+      "name": "Contrastive Astromer",
+      "arxiv_id": "2611.00150",
+      "arxiv_url": "https://arxiv.org/abs/2611.00150",
+      "category": "astronomy_research",
+      "related_repo": "astromer-science/main-code",
+      "watch_org": "astromer-science",
+      "code_status": "paper_only_watch_for_release",
+      "notes": "基于 ASTROMER 2 编码器的两阶段对比表征学习（arXiv:2611.00150），持续追踪论文版本更新及官方代码发布",
+      "versioned_id": null,
+      "title": null,
+      "published_at": null,
+      "updated_at": null,
+      "comment": null,
+      "summary": null,
+      "detected_github_links": [],
+      "org_repos": [
+        "astromer-science/UE-for-time-series-classification",
+        "astromer-science/astroco",
+        "astromer-science/main-code",
+        "astromer-science/multiband-astromer",
+        "astromer-science/python-library",
+        "astromer-science/spectromer",
+        "astromer-science/tutorials",
+        "astromer-science/weights"
+      ],
+      "fetch_error": "arxiv: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "diff": {
+        "arxiv_updated": false,
+        "previous_updated_at": null,
+        "new_github_links": [],
+        "new_org_repos": []
+      },
+      "web_verified_2026_12_25": {
+        "status": "no_new_version_or_standalone_repo",
+        "latest_version": "v1 (2026-10-30)",
+        "org_repo_count": 8,
+        "note": "VM 内 arXiv DNS 不可达，已通过 google:browse 核实仍为 v1；astromer-science 组织仓库数仍为 8，无新增独立仓库。"
+      }
+    },
+    {
+      "id": "falco",
+      "name": "FALCO",
+      "arxiv_id": "2504.20290",
+      "arxiv_url": "https://arxiv.org/abs/2504.20290",
+      "category": "astronomy_research",
+      "related_repo": null,
+      "watch_org": null,
+      "code_status": "paper_only_watch_for_release",
+      "notes": "时域天文光变曲线基础模型 FALCO（arXiv:2504.20290，含耀发识别下游任务），持续追踪论文更新及开源代码发布",
+      "versioned_id": null,
+      "title": null,
+      "published_at": null,
+      "updated_at": null,
+      "comment": null,
+      "summary": null,
+      "detected_github_links": [],
+      "org_repos": [],
+      "fetch_error": "arxiv: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "diff": {
+        "arxiv_updated": false,
+        "previous_updated_at": null,
+        "new_github_links": [],
+        "new_org_repos": []
+      },
+      "web_verified_2026_12_25": {
+        "status": "no_new_version_or_standalone_repo",
+        "latest_version": "v1 (2025-04-28), AJ 171 10 (2026)",
+        "note": "VM 内 arXiv DNS 不可达，已通过 google:browse 核实仍为 v1（DOI: 10.3847/1538-3881/ae1467），暂未见官方独立代码仓库。"
+      }
+    }
+  ],
+  "trending": {
+    "overall_daily": [
+      {
+        "slug": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "language": "Python",
+        "stars_today": "1,251 stars today",
+        "description": "Star nextlevelbuilder / ui-ux-pro-max-skill An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+      },
+      {
+        "slug": "google-gemini/demolab",
+        "url": "https://github.com/google-gemini/demolab",
+        "language": "JavaScript",
+        "stars_today": "560 stars today",
+        "description": "Star google-gemini / demolab Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+      },
+      {
+        "slug": "google/skills",
+        "url": "https://github.com/google/skills",
+        "language": "Python",
+        "stars_today": "267 stars today",
+        "description": "Star google / skills Agent Skills for Google products and technologies"
+      },
+      {
+        "slug": "NVIDIA/NOCA",
+        "url": "https://github.com/NVIDIA/NOCA",
+        "language": "Python",
+        "stars_today": "1,669 stars today",
+        "description": "Star NVIDIA / NOCA NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
+      },
+      {
+        "slug": "earendil-works/pi",
+        "url": "https://github.com/earendil-works/pi",
+        "language": "TypeScript",
+        "stars_today": "422 stars today",
+        "description": "Star earendil-works / pi AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
+      },
+      {
+        "slug": "stablyai/orca",
+        "url": "https://github.com/stablyai/orca",
+        "language": "TypeScript",
+        "stars_today": "3,035 stars today",
+        "description": "Star stablyai / orca Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+      },
+      {
+        "slug": "kalil0321/reverse-api-engineer",
+        "url": "https://github.com/kalil0321/reverse-api-engineer",
+        "language": "Python",
+        "stars_today": "986 stars today",
+        "description": "Star kalil0321 / reverse-api-engineer Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+      },
+      {
+        "slug": "f/prompts.chat",
+        "url": "https://github.com/f/prompts.chat",
+        "language": "MDX",
+        "stars_today": "127 stars today",
+        "description": "Sponsor Star f / prompts.chat f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy."
+      },
+      {
+        "slug": "hacksider/Deep-Live-Cam",
+        "url": "https://github.com/hacksider/Deep-Live-Cam",
+        "language": "Python",
+        "stars_today": "450 stars today",
+        "description": "Sponsor Star hacksider / Deep-Live-Cam real time face swap and one-click video deepfake with only a single image"
+      },
+      {
+        "slug": "alibaba/open-code-review",
+        "url": "https://github.com/alibaba/open-code-review",
+        "language": "Go",
+        "stars_today": "444 stars today",
+        "description": "Star alibaba / open-code-review Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
+      }
+    ],
+    "rust_daily": [
+      {
+        "slug": "fastrepl/anarlog",
+        "url": "https://github.com/fastrepl/anarlog",
+        "language": "Rust",
+        "stars_today": "373 stars today",
+        "description": "Sponsor Star fastrepl / anarlog Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+      },
+      {
+        "slug": "pydantic/monty",
+        "url": "https://github.com/pydantic/monty",
+        "language": "Rust",
+        "stars_today": "118 stars today",
+        "description": "Sponsor Star pydantic / monty A secure Python sandbox, written in Rust, for code written by AI."
+      },
+      {
+        "slug": "jazzenchen/agent-hud-open",
+        "url": "https://github.com/jazzenchen/agent-hud-open",
+        "language": "Rust",
+        "stars_today": "153 stars today",
+        "description": "Star jazzenchen / agent-hud-open A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch."
+      },
+      {
+        "slug": "pbakaus/impeccable",
+        "url": "https://github.com/pbakaus/impeccable",
+        "language": "Rust",
+        "stars_today": "458 stars today",
+        "description": "Star pbakaus / impeccable The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
+      },
+      {
+        "slug": "nautechsystems/nautilus_trader",
+        "url": "https://github.com/nautechsystems/nautilus_trader",
+        "language": "Rust",
+        "stars_today": "87 stars today",
+        "description": "Star nautechsystems / nautilus_trader Production-grade Rust-native trading engine with deterministic event-driven architecture"
+      },
+      {
+        "slug": "opengeos/RustGIS",
+        "url": "https://github.com/opengeos/RustGIS",
+        "language": "Rust",
+        "stars_today": "67 stars today",
+        "description": "Sponsor Star opengeos / RustGIS A fast, free and open-source GIS in pure Rust."
+      },
+      {
+        "slug": "pola-rs/polars",
+        "url": "https://github.com/pola-rs/polars",
+        "language": "Rust",
+        "stars_today": "22 stars today",
+        "description": "Star pola-rs / polars Extremely fast Query Engine for DataFrames, written in Rust"
+      },
+      {
+        "slug": "storytold/effectcraft",
+        "url": "https://github.com/storytold/effectcraft",
+        "language": "Rust",
+        "stars_today": "29 stars today",
+        "description": "Star storytold / effectcraft EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust"
+      },
+      {
+        "slug": "RamazanKara/nightjar",
+        "url": "https://github.com/RamazanKara/nightjar",
+        "language": "Rust",
+        "stars_today": "30 stars today",
+        "description": "Sponsor Star RamazanKara / nightjar Play your PC games, or work on your PC, from your phone, handheld, TV or computer. Free and open source, no accounts, no ads: low latency, HDR, any controller, one library for all your stores. Works with Rubylight, Sunshine, Apollo, Vibepollo and other Moonlight hosts."
+      },
+      {
+        "slug": "ZSeven-W/op-studio",
+        "url": "https://github.com/ZSeven-W/op-studio",
+        "language": "Rust",
+        "stars_today": "89 stars today",
+        "description": "Sponsor Star ZSeven-W / op-studio OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export."
+      }
+    ],
+    "python_daily": [
+      {
+        "slug": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "language": "Python",
+        "stars_today": "1,251 stars today",
+        "description": "Star nextlevelbuilder / ui-ux-pro-max-skill An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+      },
+      {
+        "slug": "google/skills",
+        "url": "https://github.com/google/skills",
+        "language": "Python",
+        "stars_today": "267 stars today",
+        "description": "Star google / skills Agent Skills for Google products and technologies"
+      },
+      {
+        "slug": "NVIDIA/NOCA",
+        "url": "https://github.com/NVIDIA/NOCA",
+        "language": "Python",
+        "stars_today": "1,669 stars today",
+        "description": "Star NVIDIA / NOCA NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
+      },
+      {
+        "slug": "kalil0321/reverse-api-engineer",
+        "url": "https://github.com/kalil0321/reverse-api-engineer",
+        "language": "Python",
+        "stars_today": "986 stars today",
+        "description": "Star kalil0321 / reverse-api-engineer Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+      },
+      {
+        "slug": "hacksider/Deep-Live-Cam",
+        "url": "https://github.com/hacksider/Deep-Live-Cam",
+        "language": "Python",
+        "stars_today": "450 stars today",
+        "description": "Sponsor Star hacksider / Deep-Live-Cam real time face swap and one-click video deepfake with only a single image"
+      },
+      {
+        "slug": "BerriAI/litellm",
+        "url": "https://github.com/BerriAI/litellm",
+        "language": "Python",
+        "stars_today": "75 stars today",
+        "description": "Sponsor Star BerriAI / litellm The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]"
+      },
+      {
+        "slug": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills",
+        "language": "Python",
+        "stars_today": "414 stars today",
+        "description": "Star anthropics / skills Public repository for Agent Skills"
+      },
+      {
+        "slug": "Thysrael/Horizon",
+        "url": "https://github.com/Thysrael/Horizon",
+        "language": "Python",
+        "stars_today": "361 stars today",
+        "description": "Star Thysrael / Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
+      },
+      {
+        "slug": "x119/OpenIHU",
+        "url": "https://github.com/x119/OpenIHU",
+        "language": "Python",
+        "stars_today": "37 stars today",
+        "description": "Star x119 / OpenIHU Take control of your Volvo."
+      },
+      {
+        "slug": "wanshuiyin/Auto-claude-code-research-in-sleep",
+        "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+        "language": "Python",
+        "stars_today": "40 stars today",
+        "description": "Star wanshuiyin / Auto-claude-code-research-in-sleep ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent."
+      }
+    ]
+  }
+}
