@@ -2,7 +2,7 @@
   "title": "Teri 科研仪表板",
   "subtitle": "每日论文 · arXiv",
   "schedule_badge": "工作日 东京 12:00 更新",
-  "updated_at_jst": "2026-12-30T00:03:41+09:00",
+  "updated_at_jst": "2026-12-30T00:11:57+09:00",
   "batches": [
     {
       "batch_date": "2026-12-29",
@@ -199,6 +199,167 @@
           ],
           "announce_type": "new",
           "batch_date": "2026-12-29",
+          "rights": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ]
+    },
+    {
+      "batch_date": "2026-12-25",
+      "display_date_jst": "2026-12-28",
+      "updated_at_jst": "2026-12-30T00:11:57+09:00",
+      "count": 8,
+      "papers": [
+        {
+          "arxiv_id": "2612.40905",
+          "url": "https://arxiv.org/abs/2612.40905",
+          "title": "Fractional Bayes Factor in Gravitational-Wave Model Comparisons",
+          "direction": "A",
+          "secondary_directions": [
+            "C"
+          ],
+          "priority": 5,
+          "summary_zh": "在弱先验条件下，引力波贝叶斯模型比较中的常规贝叶斯因子（BF）虽不影响参数后验，却可能对先验宽度高度敏感。本文首次将分数贝叶斯因子（FBF）引入引力波数据分析：用似然函数的一部分训练先验，再用剩余似然进行模型比较。在两类引力理论检验算例中，将训练强度设在探测阈值附近可把跨两个数量级均匀先验导致的 100 倍 BF 波动压低至约 2 倍，同时保持对真实偏离与噪声的灵敏度；作者并给出训练信噪比随总信噪比对数增长的渐近一致选取准则。",
+          "relevance_note": "直击引力波数据分析中的似然函数、先验敏感性与贝叶斯模型检验核心方法痛点。",
+          "authors": "Ziming Wang, Junjie Zhao, Lijing Shao",
+          "categories": [
+            "gr-qc",
+            "astro-ph.HE",
+            "astro-ph.IM"
+          ],
+          "announce_type": "new",
+          "batch_date": "2026-12-25",
+          "rights": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "arxiv_id": "2612.40906",
+          "url": "https://arxiv.org/abs/2612.40906",
+          "title": "Weighing Models with Gravitational Waves under Prior Uncertainty",
+          "direction": "A",
+          "secondary_directions": [
+            "C"
+          ],
+          "priority": 5,
+          "summary_zh": "本文是分数贝叶斯因子（FBF）引力波模型检验的姊妹实证工作，在模拟数据与真实观测事例 GW231028 上系统扫描先验宽度。结果表明，在接近探测阈值的有效训练信噪比下，FBF 可将常规贝叶斯因子的百倍先验波动压缩至两倍以内，同时保留对物理偏离、波形失配与共享参数体积效应的判别力；受控实验进一步揭示 GW231028 中对修正色散关系的温和支持与参数体积效应直接相关，为传统后验诊断提供了模型层面的关键补充。",
+          "relevance_note": "将 FBF 落地于真实引力波事例 GW231028 的引力理论检验与波形失配分析，建议与 2612.40905 配套精读。",
+          "authors": "Ziming Wang, Junjie Zhao, Lijing Shao",
+          "categories": [
+            "gr-qc",
+            "astro-ph.HE",
+            "astro-ph.IM"
+          ],
+          "announce_type": "new",
+          "batch_date": "2026-12-25",
+          "rights": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "arxiv_id": "2612.39814",
+          "url": "https://arxiv.org/abs/2612.39814",
+          "title": "Identifying Subpopulations and Outliers in the GWTC-5.0 Binary Black Hole Merger Population With UMAP",
+          "direction": "B",
+          "secondary_directions": [
+            "A",
+            "C"
+          ],
+          "priority": 5,
+          "summary_zh": "针对 LIGO/Virgo/KAGRA 双黑洞（BBH）族群强参数化模型可能掩盖未知结构的局限，作者将 UMAP 降维、聚类算法与超参数优化结合，对 GWTC-5.0 中 259 例 BBH 并合事件进行无模型子族群挖掘，并与层级贝叶斯推断结果对比。分析识别出啁啾质量约 8、30、15 及 6 太阳质量的四个稳定子群和三例离群事件（GW231123、GW241011、GW241110），发现低质量组内质量比与有效自旋 χ_eff 呈反相关，而层级贝叶斯在低/高质量区呈现相反趋势并反映孤立双星向动力学起源通道的过渡。",
+          "relevance_note": "同时命中 LVK GWTC-5.0 双黑洞族群分析、层级贝叶斯推断与无监督机器学习（UMAP），强烈必读。",
+          "authors": "Julius Gassert, A. J. Amsellem, I. Magaña Hernandez, A. Palmese, B. Poczos",
+          "categories": [
+            "astro-ph.HE",
+            "astro-ph.GA"
+          ],
+          "announce_type": "new",
+          "batch_date": "2026-12-25",
+          "rights": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "arxiv_id": "2612.41385",
+          "url": "https://arxiv.org/abs/2612.41385",
+          "title": "A third flare from AT 2021aeuk: brighter, longer, final?",
+          "direction": "B",
+          "secondary_directions": [],
+          "priority": 4,
+          "summary_zh": "AT 2021aeuk 是已知的重复星系核瞬变源，目前正经历第三次耀发。作者结合最新多波段观测与覆盖首次耀发及其前兆的 Gaia DR4 数据，分析其色指数演化、上升与衰减时标及复发规律。结果显示，第三次耀发正接近峰值，较前两次显著更亮、持续更久，且上升阶段出现类似首次耀发前兆的鼓包；其复发周期与时标-黑洞质量关系与重复潮汐瓦解（pTDE）候选体一致，若尚未终止，预计第四次耀发将于 2030 年 7 月出现。",
+          "relevance_note": "追踪重复核区耀发（AGN/星系核瞬变源）的多波段光变演化与 Gaia DR4 公开巡天数据。",
+          "authors": "E. Concepción, J. Majumdar, T. Petrushevska, P. J. Pessi, M. Gromadzki, Ł. Wyrzykowski, T. Jankovič, P. J. Mikołajczyk, G. Damljanovic, S. Fişek, F. Genç, A. Popowicz, A. J. Pucek",
+          "categories": [
+            "astro-ph.HE",
+            "astro-ph.GA",
+            "astro-ph.SR"
+          ],
+          "announce_type": "new",
+          "batch_date": "2026-12-25",
+          "rights": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "arxiv_id": "2612.40862",
+          "url": "https://arxiv.org/abs/2612.40862",
+          "title": "MLP Classification of cWB Triggers for Core-Collapse Supernovae Searches with a Single LIGO Detector",
+          "direction": "C",
+          "secondary_directions": [
+            "A"
+          ],
+          "priority": 4,
+          "summary_zh": "当仅单台地面引力波干涉仪在线时，核塌缩超新星（CCSN）等爆发现象无法借助多探测器符合性抑制瞬态噪声（glitch）。作者基于单台 LIGO 探测器的 coherent WaveBurst（cWB）触发特征，通过向真实噪声注入模拟 CCSN 信号训练多层感知机（MLP）分类器区分信号与瞬态噪声。在三组信噪比阈值下，模型取得 0.95–0.98 的 F1 分数与 0.9972–0.9993 的 ROC-AUC，并成功应用于 SN 2023ixf 相关的 LIGO Livingston 触发事件筛选，验证了轻量神经网络在单探测器噪点抑制中的实用性。",
+          "relevance_note": "直接面向 LIGO 地面探测器瞬态噪声分类与机器学习触发筛选，贴合方向 C 与方向 A 交叉领域。",
+          "authors": "G. M. R. Barbosa, Y. Zheng, M. Cavaglià, O. D. Aguiar",
+          "categories": [
+            "gr-qc",
+            "astro-ph.IM"
+          ],
+          "announce_type": "new",
+          "batch_date": "2026-12-25",
+          "rights": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "arxiv_id": "2612.40252",
+          "url": "https://arxiv.org/abs/2612.40252",
+          "title": "A New Detection Statistic for EMRI searches",
+          "direction": "A",
+          "secondary_directions": [],
+          "priority": 3,
+          "summary_zh": "极端质量比旋进（EMRI）信号持续时间长、参数空间极其庞大，传统最优匹配滤波在模板与信号重叠度不高时灵敏度急剧下降。作者提出了一种针对啁啾谐波信号的新型探测统计量 H 并给出高效算法。在简化 EMRI 数值实验中，在同等定位比例下，H 统计量的可探测距离在基准搜索框与扩大十倍的五维搜索框中分别达到匹配滤波的 1.5 倍和 1.67 倍，且框架可推广至其他广义引力波搜寻场景。",
+          "relevance_note": "面向大参数空间引力波搜寻的新型统计量设计（主要面向 LISA EMRI，但思路具通用性）。",
+          "authors": "Curt Cutler, María José Bustamante-Rosell",
+          "categories": [
+            "gr-qc"
+          ],
+          "announce_type": "new",
+          "batch_date": "2026-12-25",
+          "rights": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "arxiv_id": "2612.41087",
+          "url": "https://arxiv.org/abs/2612.41087",
+          "title": "Gravitational waveforms from resonant bound orbits around a hairy Kerr black hole",
+          "direction": "A",
+          "secondary_directions": [],
+          "priority": 3,
+          "summary_zh": "为通过引力波检验旋转黑洞是否偏离广义相对论 Kerr 度规，作者研究了带毛发 Kerr 黑洞时空中的类时束缚测地线与轨道共振，利用哈密顿-雅可比方程的可分离性计算了径向-极向及径向-方位角共振位置，并构造赤道共振轨道的数值 kludge 引力波波形。结果表明毛发参数会系统偏移共振位置并改变轨道动力学，在引力波波形中留下可区分的相位与振幅印记。",
+          "relevance_note": "涉及偏离 Kerr 黑洞的引力波波形建模与引力理论检验。",
+          "authors": "Sen Yang, Yu-Peng Zhang, Yu-Qiang Liu, Yu-Xiao Liu",
+          "categories": [
+            "gr-qc"
+          ],
+          "announce_type": "new",
+          "batch_date": "2026-12-25",
+          "rights": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "arxiv_id": "2612.40201",
+          "url": "https://arxiv.org/abs/2612.40201",
+          "title": "Near-IR spectroscopy for DESI quasars from Roman first-look grism data",
+          "direction": "B",
+          "secondary_directions": [],
+          "priority": 3,
+          "summary_zh": "作者利用 Roman 空间望远镜调试期 1.0–1.9 μm 无缝棱栅光谱观测了 715 颗 DESI DR1 类星体，筛选出 446 颗高质量光谱（0.08 ≲ z ≲ 4.57）开展紫外-光学-近红外联合发射线分析。Roman 的 [OIII] 与 Hα 线验证了 DESI 系统红移（79% 偏差在 500 km/s 内），在 z ~ 2 首次大样本证实低红移类星体的 Eigenvector 1 序列依然成立，并展示不同方位角棱栅观测可分辨类星体宿主星系延展辐射，为未来大规模巡天多波段 AGN 研究奠定基础。",
+          "relevance_note": "结合 DESI 公开巡天与 Roman 空间望远镜近红外光谱研究大样本类星体/AGN 及宿主星系性质。",
+          "authors": "Qiaoya Wu, Yue Shen, Ming-Yang Zhuang, Zhiwei Pan, Jason Reeves",
+          "categories": [
+            "astro-ph.GA"
+          ],
+          "announce_type": "new",
+          "batch_date": "2026-12-25",
           "rights": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
         }
       ]
