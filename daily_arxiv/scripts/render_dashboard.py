@@ -177,9 +177,6 @@ STANDALONE_TEMPLATE = """<!DOCTYPE html>
         <div class="panel-title" id="panel-subtitle">每日论文 · arXiv</div>
         <span class="pill" id="schedule-badge">工作日 东京 12:00 更新</span>
       </div>
-      <p class="desc">
-        每个工作日读取 arXiv 最近一个公告批次（周一为上周五提交的一批），仅精选地面与空间引力波数据分析、AGN flare / 引力波电磁对应体及相关 ML 与贝叶斯推断高相关新稿（排除超越广义相对论与边缘低相关论文）。点开每篇查看 arXiv 编号、新标签页链接与中文要点总结。
-      </p>
 
       <div class="tools-row">
         <input id="search-input" class="search-input" type="search" placeholder="搜索英文标题、关键词或 arXiv 编号…" />
