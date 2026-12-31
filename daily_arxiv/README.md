@@ -1,30 +1,27 @@
 # Daily arXiv 科研论文追踪（Teri 科研仪表板）
 
-本目录保存每日定时任务（日本时间 `Asia/Tokyo` 工作日 12:00）自动抓取、筛选与归档的 arXiv 最新公告论文数据。
+本目录保存每日定时任务（日本时间 `Asia/Tokyo` 工作日 12:00）自动抓取、精选与归档的 arXiv 最新公告论文数据。不再区分星等与分类，只保留高相关核心论文。
 
-## 追踪方向
+## 精选范围
 
-- **方向 A：引力波数据分析与参数估计**
-  - LIGO / Virgo / KAGRA 地面引力波探测器数据、双黑洞并合信号（BBH）
-  - GWOSC 公开数据、噪声建模、PSD、白化、似然函数和后验分布
-  - 单事件与多事件联合分析、理论模型检验及引力理论约束
-- **方向 B：AGN 与电磁对应体**
-  - 活动星系核（AGN）及多波段天文观测
-  - 引力波事件的电磁对应体、宿主星系与多信使研究
-  - 公开巡天数据（ZTF / Rubin LSST / Gaia / DESI 等）
-  - 层级贝叶斯、引力波数据族群分析与双黑洞合并起源 AGN 通道
-- **方向 C：机器学习、深度学习与贝叶斯推断**
-  - Neural Posterior Estimation (NPE) / Simulation-Based Inference (SBI)
-  - MCMC、Nested Sampling、后验校准与 Coverage 测试
-  - 将机器学习/深度学习应用于引力波、AGN 时序天文学等（过滤纯通用 AI）
+- **引力波数据分析（地面与空间）**：LIGO/Virgo/KAGRA/ET/CE、LISA/太极/天琴及 PTA 引力波背景数据分析方法（噪声建模、PSD、白化、似然与后验、波形代理、参数估计、搜寻统计量、GWTC 族群层级贝叶斯推断与 AGN 起源通道）。
+- **AGN flare 与引力波电磁对应体**：重复核区耀发 / AGN flare / 核区瞬变源（TDE 等）、去宿主光变曲线与多信使快速后随（ZTF / Rubin LSST / Gaia DR4 / WFST 等公开巡天）。
+- **直接服务于上述方向的 ML / 贝叶斯推断方法**：NPE / SBI、MCMC、Nested Sampling、后验校准、缺测巡天概率异常检测等。
+
+## 明确排除
+
+- 超越广义相对论 / 修正引力 / 额外偏振 / 毛发黑洞 / 参数化非广相偏离检验。
+- 非耀发、非电磁对应体的常规 AGN / 类星体观测（如高红移宿主星系 IFU、静态光谱/SED、EBL 吸收、GRMHD 模拟等）。
+- 与引力波数据分析或 AGN flare 时域无关的通用 AI / 天文 ML（如黑洞吸积临界点求解、常规 photo-z 集成等）。
+- 边缘相关、纯理论推导或低优先级论文（原 3★ 及以下直接过滤）。
 
 ## 目录结构
 
-- `config.json`：抓取频道、三大方向定义与 1–5★ 评分标准
+- `config.json`：抓取频道与精简筛选规则
 - `data/papers_db.json`：历史精选论文主数据库（仅记录有相关新论文的日期）
-- `data/state.json`：已处理公告批次与去重状态（含无相关论文的跳过记录）
+- `data/state.json`：已处理公告批次与去重状态
 - `reports/YYYY-MM-DD.md`：每日 Markdown 归档报告
-- `dashboard/index.html`：独立离线可打开的暗色交互式仪表板（支持日期切换、方向/星级筛选、折叠卡片、新标签页打开 arXiv 链接）
+- `dashboard/index.html`：独立离线可打开的暗色交互式仪表板（支持日期切换、搜索、折叠卡片、新标签页打开 arXiv 链接）
 - `scripts/`：抓取、入库、渲染与 GitHub 增量同步脚本
 
 ## 数据来源与许可说明

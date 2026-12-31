@@ -17,45 +17,17 @@
     "new",
     "cross"
   ],
-  "directions": {
-    "A": {
-      "code": "A",
-      "name": "引力波数据分析与参数估计",
-      "short_name": "引力波数据分析与参数估计",
-      "scope": [
-        "LIGO / Virgo / KAGRA 地面引力波探测器数据",
-        "双黑洞并合信号（BBH）",
-        "GWOSC 公开数据、噪声建模、PSD、白化、似然函数和后验分布",
-        "单事件与多事件联合分析、理论模型检验及引力理论约束"
-      ]
-    },
-    "B": {
-      "code": "B",
-      "name": "AGN 与电磁对应体",
-      "short_name": "AGN 与电磁对应体",
-      "scope": [
-        "活动星系核（AGN）及多波段天文观测",
-        "引力波事件的电磁对应体、宿主星系与多信使研究",
-        "公开巡天数据（如 ZTF、LSST/Rubin、DESI、SDSS 等）",
-        "层级贝叶斯、引力波数据族群分析与双黑洞合并起源 AGN 通道"
-      ]
-    },
-    "C": {
-      "code": "C",
-      "name": "机器学习、深度学习与贝叶斯推断",
-      "short_name": "机器学习与贝叶斯推断",
-      "scope": [
-        "Neural Posterior Estimation (NPE) / Simulation-Based Inference (SBI)",
-        "MCMC、Nested Sampling、后验校准与 Coverage 测试",
-        "将深度学习/机器学习应用于引力波、AGN 时序天文学等，而非单纯通用 AI"
-      ]
-    }
-  },
-  "rating_rubric": {
-    "5": "核心必读：直接命中 LIGO/Virgo/KAGRA BBH 参数估计与噪声/似然建模、AGN 通道双黑洞起源/层级贝叶斯、或面向引力波/AGN 时序的 NPE/SBI/后验校准核心方法",
-    "4": "强相关精读：与 A/B/C 方向高度相关，在物理建模、观测方法、多信使或贝叶斯/ML 算法上有显著参考价值",
-    "3": "相关速览：明确属于三个方向之一，有一定借鉴意义或背景更新价值",
-    "2": "边缘相关：与方向存在交叉（如空间引力波/PTA 数据方法、一般 AGN 观测或巡天方法），可选择性了解",
-    "1": "弱相关：通常直接过滤不收录"
-  }
+  "use_categories": false,
+  "use_star_ratings": false,
+  "focus_scope": [
+    "引力波数据分析（地面 LVK/ET/CE 与空间 LISA/太极/天琴，以及 PTA GW 背景数据分析方法）：噪声建模、PSD、白化、似然与后验、代理波形、参数估计、搜寻统计量、单/多事件与族群层级贝叶斯推断（如 GWTC / BBH 起源 AGN 通道）",
+    "AGN flare 与引力波电磁对应体：重复核区耀发 / TDE / 变脸 AGN 耀发光变、去宿主光变曲线、多信使快速后随与千新星探测（面向 ZTF / LSST / Gaia DR4 / WFST 等公开巡天）",
+    "直接应用于上述引力波数据分析或 AGN flare 时域天文的机器学习、深度学习与贝叶斯推断方法（NPE / SBI、MCMC、Nested Sampling、后验校准、异常检测等）"
+  ],
+  "exclusions": [
+    "超越广义相对论 / 修正引力 / 额外偏振 / 毛发黑洞 / 参数化非广相偏离检验（如 MOG、hairy Kerr、Kalb-Ramond、alternative polarizations、parametrized GR deviations 等）",
+    "与引力波电磁对应体或 AGN flare 无关的普通 AGN / 类星体观测（如高红移类星体 IFU 宿主星系气体动力学、静态光谱/SED、EBL 吸收、双类星体透镜甄别、Sgr A* GRMHD 磁通量管模拟等）",
+    "通用 AI 或与引力波数据分析 / AGN flare 时域无关的天文机器学习（如普通测光红移 photo-z 集成、黑洞吸积流临界点求解、恒星参数估计等）",
+    "边缘相关、纯理论推导或低优先级论文（相当于原 3★ 及以下直接过滤不收录）"
+  ]
 }
