@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Additive sync of /home/antigravity/daily_arxiv/ to GitHub under `daily_arxiv/`.
+"""Additive sync of daily_arxiv/ to GitHub under `daily_arxiv/`.
 
 Uses the GitHub Git Data REST API with `base_tree` so sibling directories in
-`chicew/astro-github-tracker` (such as `reports/`, `snapshots/`, `scripts/`)
-are NEVER modified or deleted. Includes retry on non-fast-forward race (409/422)
-in case the sibling 12:00 JST task pushes at the same moment.
+`chicew/astro-github-tracker` (`github_tracker/`, `group_tracker/`, `scripts/`)
+are NEVER modified or deleted. Automatically refreshes the Direction 2
+timestamp index inside root `README.md` in the same atomic commit and retries
+on non-fast-forward race conditions (409/422).
 
 Usage:
     python3 sync_github.py [--message "..."] [--dry-run]
@@ -14,19 +15,20 @@ from __future__ import annotations
 
 import argparse
 import base64
+from datetime import datetime, timedelta, timezone
 import fnmatch
 import hashlib
 import json
 import os
+from pathlib import Path
+import re
 import sys
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone, timedelta
-from pathlib import Path
 
-BASE_DIR = Path("/home/antigravity/daily_arxiv")
+BASE_DIR = Path(__file__).resolve().parent.parent
 DEFAULT_REPO = "chicew/astro-github-tracker"
 DEFAULT_BRANCH = "main"
 DEFAULT_PREFIX = "daily_arxiv"
@@ -34,6 +36,9 @@ JST = timezone(timedelta(hours=9))
 
 IGNORE_DIRS = {"__pycache__", ".git", "raw_batches"}
 IGNORE_FILES = {"*.pyc", "*.tmp", ".DS_Store", "artifact_data_block.txt"}
+
+WEEKDAYS_ZH = ["周一", "周二", "周三", "周四", "周五", "周六", "周日"]
+VISIBLE_LIMIT = 12
 
 
 class GitHubAPIError(RuntimeError):
@@ -121,6 +126,160 @@ def collect_local_files(root: Path, prefix: str) -> list[dict]:
     return files
 
 
+def fmt_date_link(date_str: str, rel_url: str) -> str:
+    try:
+        dt = datetime.strptime(date_str, "%Y-%m-%d")
+        return f"[**`{date_str}`**]({rel_url}) ({WEEKDAYS_ZH[dt.weekday()]})"
+    except ValueError:
+        return f"[**`{date_str}`**]({rel_url})"
+
+
+def build_readme_sections(root: Path, prefix: str) -> tuple[str, str]:
+    prefix_clean = prefix.strip("/")
+    p = f"{prefix_clean}/" if prefix_clean else ""
+    reports_dir = root / "reports"
+    db_path = root / "data" / "papers_db.json"
+    batches_by_date: dict[str, dict] = {}
+    if db_path.is_file():
+        try:
+            db = json.loads(db_path.read_text(encoding="utf-8"))
+            for batch in db.get("batches", []):
+                bdate = str(batch.get("batch_date") or "").strip()
+                if bdate:
+                    batches_by_date[bdate] = batch
+        except (json.JSONDecodeError, OSError):
+            pass
+
+    report_files = sorted(
+        (
+            f
+            for f in reports_dir.glob("20*.md")
+            if re.fullmatch(r"\d{4}-\d{2}-\d{2}", f.stem)
+        ),
+        key=lambda f: f.stem,
+        reverse=True,
+    )
+
+    rows: list[str] = []
+    latest_date = "—"
+    latest_link = "暂无"
+
+    for idx, rpath in enumerate(report_files):
+        date_str = rpath.stem
+        batch = batches_by_date.get(date_str)
+        count_str = "—"
+        highlight = "—"
+
+        if batch and isinstance(batch.get("papers"), list):
+            papers = batch["papers"]
+            count_str = f"{len(papers)} 篇"
+            if papers:
+                first_title = str(papers[0].get("title") or "").strip()
+                if len(first_title) > 72:
+                    first_title = first_title[:69].rstrip() + "..."
+                highlight = first_title.replace("|", "\\|")
+                if len(papers) > 1:
+                    highlight += f" 等 {len(papers)} 篇"
+        else:
+            try:
+                text = rpath.read_text(encoding="utf-8")
+                headings = [
+                    re.sub(r"^##\s+\d+\.\s*", "", line).strip()
+                    for line in text.splitlines()
+                    if re.match(r"^##\s+\d+\.\s+", line)
+                ]
+                if headings:
+                    count_str = f"{len(headings)} 篇"
+                    first_title = headings[0]
+                    if len(first_title) > 72:
+                        first_title = first_title[:69].rstrip() + "..."
+                    highlight = first_title.replace("|", "\\|")
+                    if len(headings) > 1:
+                        highlight += f" 等 {len(headings)} 篇"
+            except OSError:
+                pass
+
+        report_rel = f"{p}reports/{rpath.name}"
+        rows.append(
+            f"| {fmt_date_link(date_str, report_rel)} | {count_str} | {highlight} |"
+        )
+        if idx == 0:
+            latest_date = f"[`{date_str}`]({report_rel})"
+            suffix = f"（{count_str}）" if count_str != "—" else ""
+            latest_link = f"[阅读 {date_str} 精选{suffix}]({report_rel})"
+
+    latest_row = (
+        f"| **② 工作日每日 arXiv 精选** | 工作日 `12:00` | {latest_date} | "
+        f"{latest_link} | [说明]({p}README.md) · [看板]({p}dashboard/index.html) |"
+    )
+
+    if not rows:
+        return latest_row, "_暂无归档批次。_"
+
+    header = (
+        "| 时间戳（点击直达） | 精选篇数 | 当期焦点 |\n"
+        "| :--- | :--- | :--- |"
+    )
+    visible = rows[:VISIBLE_LIMIT]
+    hidden = rows[VISIBLE_LIMIT:]
+    parts = [header, *visible]
+    if hidden:
+        parts.append("")
+        parts.append(f"<details>\n<summary>展开查看更早批次（共 {len(hidden)} 期）</summary>\n")
+        parts.append(header)
+        parts.extend(hidden)
+        parts.append("\n</details>")
+    return latest_row, "\n".join(parts)
+
+
+def patch_root_readme(
+    readme_text: str, latest_row: str, index_block: str
+) -> str | None:
+    updated = readme_text
+
+    latest_pat = re.compile(
+        r"(<!-- LATEST_SUMMARY_START -->\n)(.*?)(\n<!-- LATEST_SUMMARY_END -->)",
+        re.DOTALL,
+    )
+    m_latest = latest_pat.search(updated)
+    if not m_latest:
+        return None
+    table_lines = m_latest.group(2).splitlines()
+    replaced_row = False
+    for i, line in enumerate(table_lines):
+        if line.startswith("| **②"):
+            table_lines[i] = latest_row
+            replaced_row = True
+            break
+    if not replaced_row:
+        return None
+    updated = (
+        updated[: m_latest.start(2)]
+        + "\n".join(table_lines)
+        + updated[m_latest.end(2) :]
+    )
+
+    idx_pat = re.compile(
+        r"(<!-- INDEX_DAILY_ARXIV_START -->\n)(.*?)(\n<!-- INDEX_DAILY_ARXIV_END -->)",
+        re.DOTALL,
+    )
+    if not idx_pat.search(updated):
+        return None
+    updated = idx_pat.sub(lambda m: f"{m.group(1)}{index_block}{m.group(3)}", updated, count=1)
+    return updated
+
+
+def fetch_remote_readme(
+    repo: str, remote_map: dict[str, tuple[str, str]], token: str
+) -> str | None:
+    entry = remote_map.get("README.md")
+    if not entry:
+        return None
+    blob = api_request("GET", f"/repos/{repo}/git/blobs/{entry[0]}", token)
+    raw = base64.b64decode(blob.get("content", ""))
+    return raw.decode("utf-8")
+
+
 def sync_once(
     repo: str,
     branch: str,
@@ -149,6 +308,24 @@ def sync_once(
     for entry in tree_obj.get("tree", []):
         if entry.get("type") == "blob":
             remote_map[str(entry["path"])] = (str(entry["sha"]), str(entry["mode"]))
+
+    try:
+        remote_readme = fetch_remote_readme(repo, remote_map, token)
+        if remote_readme is not None:
+            latest_row, index_block = build_readme_sections(BASE_DIR, prefix)
+            patched = patch_root_readme(remote_readme, latest_row, index_block)
+            if patched is not None:
+                readme_bytes = patched.encode("utf-8")
+                local_files.append(
+                    {
+                        "path": "README.md",
+                        "mode": "100644",
+                        "sha": git_blob_sha1(readme_bytes),
+                        "data": readme_bytes,
+                    }
+                )
+    except (GitHubAPIError, RuntimeError, UnicodeDecodeError) as exc:
+        print(f"WARN: skipped root README.md auto-index update: {exc}", file=sys.stderr)
 
     changed_files: list[dict] = []
     for item in local_files:

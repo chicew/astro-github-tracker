@@ -21,7 +21,7 @@ TRACKER_DIR = Path(__file__).resolve().parent.parent
 REPORTS_DIR = TRACKER_DIR / "reports"
 SNAPSHOTS_DIR = TRACKER_DIR / "snapshots"
 DASHBOARD_DIR = TRACKER_DIR / "dashboard"
-GITHUB_BLOB_BASE = "https://github.com/chicew/astro-github-tracker/blob/main/reports"
+GITHUB_BLOB_BASE = "https://github.com/chicew/astro-github-tracker/blob/main/github_tracker/reports"
 JST = ZoneInfo("Asia/Tokyo")
 WEEKDAYS_ZH = ["周一", "周二", "周三", "周四", "周五", "周六", "周日"]
 
