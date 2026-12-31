@@ -22,7 +22,8 @@
 ## 4. 每日汇报规格与筛选规则
 - **时区与命名规范**：所有日期、快照文件名（`snapshots/YYYY-MM-DD.json`）与研报归档（`reports/YYYY-MM-DD.md`）均以 **日本时间（Asia/Tokyo, JST）** 为准。
 - **每日推送时间**：日本时间每天 **12:00**（从 `2026-12-21` 开始正式推送，续接同一对话）。
-- **GitHub 自动同步**：每日生成的快照与研报通过 `scripts/sync_github.py` 自动原子提交并推送至私有仓库 `chicew/astro-github-tracker`（`main` 分支）。
+- **侧边栏交互式看板 Artifact**：完整深度研报统一增量写入单个侧边栏 HTML Artifact（`astro_github_tracker_dashboard.html`），支持按日期切换、按板块筛选、源码导读领域过滤与跨天搜索；聊天框内仅输出 4–6 行精炼要点提示与链接，避免对话刷屏。
+- **GitHub 自动同步**：每日生成的快照、研报与离线看板通过 `scripts/sync_github.py` 自动原子提交并推送至私有仓库 `chicew/astro-github-tracker`（`main` 分支）。
 - **研报四大固定模块**：
   1. **一、今日变化总览**
      - 🆕 今日新增上榜 / 新发布项目
