@@ -117,7 +117,6 @@ def parse_report_entry(rpath: Path) -> dict:
         "date": date_str,
         "weekday": weekday,
         "title": title or f"每日研报｜{date_str}",
-        "meta_md": meta_md,
         "github_url": f"{GITHUB_BLOB_BASE}/{date_str}.md",
         "deep_dive": {
             "domain": dd_domain,
@@ -336,7 +335,6 @@ HTML_SHELL = r"""<!DOCTYPE html>
               <a id="day-gh-link" href="#" target="_blank" rel="noopener noreferrer" class="text-xs px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--sidebar)] text-[var(--link)] hover:opacity-80 whitespace-nowrap">当日原文 ↗</a>
             </div>
           </div>
-          <div id="day-meta" class="text-xs"></div>
           <div id="section-tabs" class="flex items-center gap-1.5 overflow-x-auto whitespace-nowrap pt-2 border-t border-[var(--border)] text-xs"></div>
         </section>
 
@@ -561,7 +559,6 @@ __DAYS_SCRIPTS__
       const elMobileSelect = document.getElementById("m-date-select");
       const elDayTitle = document.getElementById("day-title");
       const elDayPills = document.getElementById("day-pills");
-      const elDayMeta = document.getElementById("day-meta");
       const elDayGhLink = document.getElementById("day-gh-link");
       const elTabs = document.getElementById("section-tabs");
       const elContainer = document.getElementById("sections-container");
@@ -665,7 +662,6 @@ __DAYS_SCRIPTS__
         if (!day) {
           elDayTitle.textContent = "暂无匹配的研报";
           elDayPills.innerHTML = "";
-          elDayMeta.innerHTML = "";
           elTabs.innerHTML = "";
           elContainer.innerHTML = '<div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-6 text-center text-xs text-[var(--muted-foreground)]">请调整筛选条件或搜索词</div>';
           return;
@@ -673,7 +669,6 @@ __DAYS_SCRIPTS__
 
         elDayTitle.textContent = day.title;
         elDayGhLink.href = day.github_url;
-        elDayMeta.innerHTML = day.meta_md ? mdToHtml(day.meta_md) : "";
 
         const pills = [];
         const info = domainBadgeInfo(day.deep_dive?.domain);
