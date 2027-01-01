@@ -2,8 +2,61 @@
   "title": "Teri 科研仪表板",
   "subtitle": "每日论文 · arXiv",
   "schedule_badge": "工作日 东京 12:00 更新",
-  "updated_at_jst": "2026-12-31T14:17:40+09:00",
+  "updated_at_jst": "2027-01-01T12:01:42+09:00",
   "batches": [
+    {
+      "batch_date": "2026-12-31",
+      "display_date_jst": "2027-01-01",
+      "updated_at_jst": "2027-01-01T12:01:42+09:00",
+      "count": 3,
+      "papers": [
+        {
+          "arxiv_id": "2612.47196",
+          "url": "https://arxiv.org/abs/2612.47196",
+          "title": "Rapid Gravitational-Wave Inference with Batched Parallel Tempering",
+          "summary_zh": "为消除波形或探测器校准更新后重跑参数估计的算力瓶颈（单事件常耗时数小时），作者提出 GWPT-CUDA 并行回火采样框架：由多核 CPU 并行生成波形，原生 CUDA 内核在单块消费级 GPU 上跨温度批量计算全频点多探测器网络似然，并联合采样波源与校准参数。该方法在 2 小时内完成 5 例双黑洞并合事件（含 GWTC-5.0 新候选中信噪比最高的 2 例）的重分析；与官方目录相比，每事件 15 个参数的后验中位数归一化偏差中值仅 0.78%，90% 置信区间宽度偏差中值仅 1.12%。",
+          "relevance_note": "直击地面引力波双黑洞参数估计、校准联合采样、全频点似然加速与 GWTC-5.0 实战分析。",
+          "authors": "Hengyu Wu, Tonghua Liu, Cheng-Gang Shao, Shuo Cao, Bing Sun, Marek Biesiada, Kai Liao",
+          "categories": [
+            "astro-ph.IM",
+            "gr-qc"
+          ],
+          "announce_type": "new",
+          "batch_date": "2026-12-31",
+          "rights": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "arxiv_id": "2612.48068",
+          "url": "https://arxiv.org/abs/2612.48068",
+          "title": "A candidate milli-parsec-scale supermassive black hole binary revealed by optical periodic variability with a phase flip",
+          "summary_zh": "在双 AGN 系统 J0933+2114（z = 0.172）的东北核区，数十年光学光变监测揭示出显著的 299 天周期性光变（高于红噪声 3σ），且在 2022 年出现近半个周期的突发相位翻转。该行为最契合双超大质量黑洞（SMBH）轨道多普勒增亮调制（两颗迷你吸积盘交替主导辐射），据此推断双黑洞间距仅约 2 毫秒差距（mpc），属于已知最紧密候选体之一。作者指出光学周期光变中的相位翻转可为 Rubin 等时域巡天高效筛选毫秒差距级低频引力波源电磁候选体提供新方法。",
+          "relevance_note": "结合 AGN 时域光学光变监测与低频空间/PTA 引力波源电磁对应体搜寻，直接面向 Rubin 巡天时代。",
+          "authors": "Yang Huang, Di Luo, Yangwei Zhang, Junqiang Ge, Yuguang Chen, Youjun Lu, Shaoming Hu, Jifeng Liu, Roberto Soria, Hao Wu, Qikang Feng, Haozhu Fu, Zikun Lin, Shuyuan Wei, Ning Jiang, Jinming Bai",
+          "categories": [
+            "astro-ph.GA",
+            "astro-ph.HE"
+          ],
+          "announce_type": "new",
+          "batch_date": "2026-12-31",
+          "rights": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "arxiv_id": "2612.48569",
+          "url": "https://arxiv.org/abs/2612.48569",
+          "title": "Limits on Detecting Hellings-Downs Correlations with Gamma-Ray Pulsars",
+          "summary_zh": "研究利用 Fermi-LAT 18.1 年伽马射线计时数据（24 颗脉冲星）探测引力波背景 Hellings-Downs 空间关联的可行性，在 h_c ∝ f^{-2/3} 假设下给出 1 yr^{-1} 处特征应变 95% 置信上限 A < 3.53×10^{-15}。基于 NANOGrav 15 年 90% 区间上端振幅（A = 3.1×10^{-15}）的前 12 阶谐波各向同性高斯引力波背景模拟显示，在已知计时参数与 5% 误报率下，二次型检验的检出功效为 19.47%，而相位型检验均不超过 30.85%。",
+          "relevance_note": "利用 Fermi 公开计时数据对引力波背景 Hellings-Downs 关联开展贝叶斯上限约束与检出功效分析。",
+          "authors": "Jianli Zhang, Yunlong Zhang, Ran Duan",
+          "categories": [
+            "astro-ph.HE",
+            "astro-ph.CO"
+          ],
+          "announce_type": "new",
+          "batch_date": "2026-12-31",
+          "rights": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ]
+    },
     {
       "batch_date": "2026-12-30",
       "display_date_jst": "2026-12-30",

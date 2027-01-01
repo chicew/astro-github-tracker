@@ -15,7 +15,7 @@
 | 追踪方向 | 更新频率（JST） | 最新时间戳 | 直达最新内容 | 模块入口 |
 | :--- | :--- | :--- | :--- | :--- |
 | **① 每日 GitHub & 天文科研前沿** | 每天 `12:00` | [`2026-12-31`](github_tracker/reports/2026-12-31.md) | [阅读 2026-12-31 研报](github_tracker/reports/2026-12-31.md)（导读：科研模型 · `LiamCPinchbeck/BilbyFlow`） | [说明](github_tracker/README.md) · [看板](github_tracker/dashboard/index.html) |
-| **② 工作日每日 arXiv 精选** | 工作日 `12:00` | [`2026-12-30`](daily_arxiv/reports/2026-12-30.md) | [阅读 2026-12-30 精选（4 篇）](daily_arxiv/reports/2026-12-30.md) | [说明](daily_arxiv/README.md) · [看板](daily_arxiv/dashboard/index.html) |
+| **② 工作日每日 arXiv 精选** | 工作日 `12:00` | [`2026-12-31`](daily_arxiv/reports/2026-12-31.md) | [阅读 2026-12-31 精选（3 篇）](daily_arxiv/reports/2026-12-31.md) | [说明](daily_arxiv/README.md) · [看板](daily_arxiv/dashboard/index.html) |
 | **③ 每周研究大组与作者追踪** | 每周六 `13:00` | [`2026-12-31`](group_tracker/gw_ai_group_tracker.md#2026-12-31) | [查看 2026-12-31 基础汇总](group_tracker/gw_ai_group_tracker.md#2026-12-31) | [说明](group_tracker/README.md) · [主文档](group_tracker/gw_ai_group_tracker.md) |
 <!-- LATEST_SUMMARY_END -->
 
@@ -56,6 +56,7 @@
 <!-- INDEX_DAILY_ARXIV_START -->
 | 时间戳（点击直达） | 精选篇数 | 当期焦点 |
 | :--- | :--- | :--- |
+| [**`2026-12-31`**](daily_arxiv/reports/2026-12-31.md) (周四) | 3 篇 | Rapid Gravitational-Wave Inference with Batched Parallel Tempering 等 3 篇 |
 | [**`2026-12-30`**](daily_arxiv/reports/2026-12-30.md) (周三) | 4 篇 | Differentiable, GPU-accelerated surrogates of time-domain gravitation... 等 4 篇 |
 | [**`2026-12-29`**](daily_arxiv/reports/2026-12-29.md) (周二) | 4 篇 | Search for a Gravitational-Wave Background with Gaia DR4 Quasar Epoch... 等 4 篇 |
 | [**`2026-12-25`**](daily_arxiv/reports/2026-12-25.md) (周五) | 6 篇 | Fractional Bayes Factor in Gravitational-Wave Model Comparisons 等 6 篇 |
