@@ -14,7 +14,7 @@
 <!-- LATEST_SUMMARY_START -->
 | 追踪方向 | 更新频率（JST） | 最新时间戳 | 直达最新内容 | 模块入口 |
 | :--- | :--- | :--- | :--- | :--- |
-| **① 每日 GitHub & 天文科研前沿** | 每天 `12:00` | [`2026-12-31`](github_tracker/reports/2026-12-31.md) | [阅读 2026-12-31 研报](github_tracker/reports/2026-12-31.md)（导读：科研模型 · `LiamCPinchbeck/BilbyFlow`） | [说明](github_tracker/README.md) · [看板](github_tracker/dashboard/index.html) |
+| **① 每日 GitHub & 天文科研前沿** | 每天 `12:00` | [`2027-01-01`](github_tracker/reports/2027-01-01.md) | [阅读 2027-01-01 研报](github_tracker/reports/2027-01-01.md)（导读：底层框架 · `storytold/gridcraft`） | [说明](github_tracker/README.md) · [看板](github_tracker/dashboard/index.html) |
 | **② 工作日每日 arXiv 精选** | 工作日 `12:00` | [`2026-12-31`](daily_arxiv/reports/2026-12-31.md) | [阅读 2026-12-31 精选（3 篇）](daily_arxiv/reports/2026-12-31.md) | [说明](daily_arxiv/README.md) · [看板](daily_arxiv/dashboard/index.html) |
 | **③ 每周研究大组与作者追踪** | 每周六 `13:00` | [`2026-12-31`](group_tracker/gw_ai_group_tracker.md#2026-12-31) | [查看 2026-12-31 基础汇总](group_tracker/gw_ai_group_tracker.md#2026-12-31) | [说明](group_tracker/README.md) · [主文档](group_tracker/gw_ai_group_tracker.md) |
 <!-- LATEST_SUMMARY_END -->
@@ -31,6 +31,7 @@
 <!-- INDEX_GITHUB_TRACKER_START -->
 | 时间戳（点击直达） | 当日深度源码导读 | 对应文件 |
 | :--- | :--- | :--- |
+| [**`2027-01-01`**](github_tracker/reports/2027-01-01.md) (周五) | 底层框架 · `storytold/gridcraft` | [研报](github_tracker/reports/2027-01-01.md) · [JSON 快照](github_tracker/snapshots/2027-01-01.json) |
 | [**`2026-12-31`**](github_tracker/reports/2026-12-31.md) (周四) | 科研模型 · `LiamCPinchbeck/BilbyFlow` | [研报](github_tracker/reports/2026-12-31.md) · [JSON 快照](github_tracker/snapshots/2026-12-31.json) |
 | [**`2026-12-30`**](github_tracker/reports/2026-12-30.md) (周三) | 底层框架 · `google/langextract` | [研报](github_tracker/reports/2026-12-30.md) · [JSON 快照](github_tracker/snapshots/2026-12-30.json) |
 | [**`2026-12-29`**](github_tracker/reports/2026-12-29.md) (周二) | 科研模型 · `dingo-gw/dingo` | [研报](github_tracker/reports/2026-12-29.md) · [JSON 快照](github_tracker/snapshots/2026-12-29.json) |
