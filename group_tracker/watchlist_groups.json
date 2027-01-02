@@ -2,7 +2,7 @@
   "version": 1,
   "timezone": "Asia/Tokyo",
   "schedule": "Every Saturday 13:00 Asia/Tokyo (cron: 0 13 * * 6)",
-  "last_checked_jst": "2026-12-31",
+  "last_checked_jst": "2027-01-02",
   "artifact_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/972594c0-cfbd-441c-9542-b2c2774ac029/gw_ai_group_tracker.md",
   "github_repo": "chicew/astro-github-tracker",
   "github_prefix": "group_tracker",
@@ -54,7 +54,12 @@
     "2009.10185",
     "2510.12932",
     "2510.17960",
-    "2511.21479"
+    "2511.21479",
+    "2612.25668",
+    "2612.27087",
+    "2612.29942",
+    "2612.37416",
+    "2612.45019"
   ],
   "directions": [
     {
@@ -64,42 +69,118 @@
         {
           "id": "1.1",
           "name": "DINGO 联合组（MPI-IS / AEI / ETH / Nottingham）",
-          "authors": ["Maximilian Dax", "Stephen R. Green", "Jonathan Gair", "Annalena Kofler", "Alessandra Buonanno", "Bernhard Schölkopf", "Jakob H. Macke"],
-          "github_orgs": ["dingo-gw"],
-          "github_repos": ["dingo-gw/dingo", "dingo-gw/dingo-T1", "dingo-gw/binary-neutron-star-demo"],
-          "keywords": ["DINGO", "neural posterior estimation gravitational wave", "test-time training gravitational wave"]
+          "authors": [
+            "Maximilian Dax",
+            "Stephen R. Green",
+            "Jonathan Gair",
+            "Annalena Kofler",
+            "Alessandra Buonanno",
+            "Bernhard Schölkopf",
+            "Jakob H. Macke"
+          ],
+          "github_orgs": [
+            "dingo-gw"
+          ],
+          "github_repos": [
+            "dingo-gw/dingo",
+            "dingo-gw/dingo-T1",
+            "dingo-gw/binary-neutron-star-demo"
+          ],
+          "keywords": [
+            "DINGO",
+            "neural posterior estimation gravitational wave",
+            "test-time training gravitational wave"
+          ]
         },
         {
           "id": "1.2",
           "name": "MIT / UMN / NSF A3D3 多信使 AI 组（ML4GW）",
-          "authors": ["Erik Katsavounidis", "Michael W. Coughlin", "Ethan Marx", "William Benoit", "Deep Chatterjee"],
-          "github_orgs": ["ML4GW"],
-          "github_repos": ["ML4GW/aframe", "ML4GW/amplfi", "ML4GW/DeepClean"],
-          "keywords": ["Aframe gravitational wave", "AMPLFI gravitational wave", "DeepClean gravitational wave"]
+          "authors": [
+            "Erik Katsavounidis",
+            "Michael W. Coughlin",
+            "Ethan Marx",
+            "William Benoit",
+            "Deep Chatterjee"
+          ],
+          "github_orgs": [
+            "ML4GW"
+          ],
+          "github_repos": [
+            "ML4GW/aframe",
+            "ML4GW/amplfi",
+            "ML4GW/DeepClean"
+          ],
+          "keywords": [
+            "Aframe gravitational wave",
+            "AMPLFI gravitational wave",
+            "DeepClean gravitational wave"
+          ]
         },
         {
           "id": "1.3",
           "name": "塞萨洛尼基 AUTH & 约阿尼纳大学组",
-          "authors": ["Nikolaos Stergioulas", "Grigorios Papigkiotis", "Georgios Vardakas", "Alexandra E. Koloniari"],
+          "authors": [
+            "Nikolaos Stergioulas",
+            "Grigorios Papigkiotis",
+            "Georgios Vardakas",
+            "Alexandra E. Koloniari"
+          ],
           "github_orgs": [],
-          "github_repos": ["vivinousi/gw-detection-deep-learning"],
-          "keywords": ["GW-FALCON", "AresGW", "early warning gravitational wave deep learning"]
+          "github_repos": [
+            "vivinousi/gw-detection-deep-learning"
+          ],
+          "keywords": [
+            "GW-FALCON",
+            "AresGW",
+            "early warning gravitational wave deep learning"
+          ]
         },
         {
           "id": "1.4",
           "name": "荷兰 Nikhef / GRAPPA & 格拉斯哥 / 澳洲采样与 NPE 组",
-          "authors": ["Christoph Weniger", "Samaya Nissanke", "Chris Messenger", "Michael J. Williams", "Liam C. Pinchbeck"],
-          "github_orgs": ["PEREGRINE-GW", "undark-lab"],
-          "github_repos": ["PEREGRINE-GW/peregrine", "PEREGRINE-GW/saqqara", "mj-will/nessai-gw", "LiamCPinchbeck/BilbyFlow"],
-          "keywords": ["Peregrine gravitational wave", "nessai gravitational wave", "BilbyFlow"]
+          "authors": [
+            "Christoph Weniger",
+            "Samaya Nissanke",
+            "Chris Messenger",
+            "Michael J. Williams",
+            "Liam C. Pinchbeck"
+          ],
+          "github_orgs": [
+            "PEREGRINE-GW",
+            "undark-lab"
+          ],
+          "github_repos": [
+            "PEREGRINE-GW/peregrine",
+            "PEREGRINE-GW/saqqara",
+            "mj-will/nessai-gw",
+            "LiamCPinchbeck/BilbyFlow"
+          ],
+          "keywords": [
+            "Peregrine gravitational wave",
+            "nessai gravitational wave",
+            "BilbyFlow"
+          ]
         },
         {
           "id": "1.5",
           "name": "UBC / Caltech & Argonne / 博洛尼亚（EGO-Virgo / ET）组",
-          "authors": ["Jess McIver", "Eliu Huerta", "Elena Cuoco", "Vicky Kalogera"],
-          "github_orgs": ["GWML"],
-          "github_repos": ["GWML/GWSkyNet"],
-          "keywords": ["GWSkyNet", "Einstein Telescope machine learning", "Gravity Spy"]
+          "authors": [
+            "Jess McIver",
+            "Eliu Huerta",
+            "Elena Cuoco",
+            "Vicky Kalogera"
+          ],
+          "github_orgs": [
+            "GWML"
+          ],
+          "github_repos": [
+            "GWML/GWSkyNet"
+          ],
+          "keywords": [
+            "GWSkyNet",
+            "Einstein Telescope machine learning",
+            "Gravity Spy"
+          ]
         }
       ]
     },
@@ -110,26 +191,72 @@
         {
           "id": "2.1",
           "name": "LISA-DINGO & 米兰比可卡 / AEI 联合组",
-          "authors": ["Davide Gerosa", "Alice Spadaro", "Riccardo Buscicchio", "Jonathan Gair", "Stephen R. Green"],
+          "authors": [
+            "Davide Gerosa",
+            "Alice Spadaro",
+            "Riccardo Buscicchio",
+            "Jonathan Gair",
+            "Stephen R. Green"
+          ],
           "github_orgs": [],
-          "github_repos": ["AliSword/dingo-lisa"],
-          "keywords": ["DINGO LISA", "simulation-based inference LISA massive black hole"]
+          "github_repos": [
+            "AliSword/dingo-lisa"
+          ],
+          "keywords": [
+            "DINGO LISA",
+            "simulation-based inference LISA massive black hole"
+          ]
         },
         {
           "id": "2.2",
           "name": "欧洲 / NASA / 奥克兰 LISA Global Fit & SBI 组",
-          "authors": ["Michael L. Katz", "Stanislav Babak", "Sylvain Marsat", "Natalia Korsakova", "Enrico Barausse", "Roberto Trotta", "Matthew C. Edwards"],
-          "github_orgs": [],
-          "github_repos": ["mikekatz04/BBHx", "mikekatz04/lisa-on-gpu", "BlackHolePerturbationToolkit/FastEMRIWaveforms"],
-          "keywords": ["LISA global fit machine learning", "LISA simulation-based inference", "LISA flow matching data gaps"]
+          "authors": [
+            "Michael L. Katz",
+            "Stanislav Babak",
+            "Sylvain Marsat",
+            "Natalia Korsakova",
+            "Enrico Barausse",
+            "Roberto Trotta",
+            "Matthew C. Edwards"
+          ],
+          "github_orgs": [
+            "lisa-falcon"
+          ],
+          "github_repos": [
+            "mikekatz04/BBHx",
+            "mikekatz04/lisa-on-gpu",
+            "BlackHolePerturbationToolkit/FastEMRIWaveforms",
+            "lisa-falcon/falcon-mbhb-sbi",
+            "lisa-falcon/mbhb-ns",
+            "asasli/heron"
+          ],
+          "keywords": [
+            "LISA global fit machine learning",
+            "LISA simulation-based inference",
+            "LISA flow matching data gaps"
+          ]
         },
         {
           "id": "2.3",
           "name": "中国空间引力波 AI 组（太极 / 天琴 / SHAO）",
-          "authors": ["Zong-Kuan Guo", "Zhoujian Cao", "He Wang", "Bo Liang", "Minghui Du", "Yi-Ming Hu", "Wenbiao Han"],
+          "authors": [
+            "Zong-Kuan Guo",
+            "Zhoujian Cao",
+            "He Wang",
+            "Bo Liang",
+            "Minghui Du",
+            "Yi-Ming Hu",
+            "Wenbiao Han"
+          ],
           "github_orgs": [],
-          "github_repos": ["aspirinliang/FM-MCMC"],
-          "keywords": ["Taiji gravitational wave deep learning", "TianQin gravitational wave machine learning", "EMRI simulation-based inference"]
+          "github_repos": [
+            "aspirinliang/FM-MCMC"
+          ],
+          "keywords": [
+            "Taiji gravitational wave deep learning",
+            "TianQin gravitational wave machine learning",
+            "EMRI simulation-based inference"
+          ]
         }
       ]
     },
@@ -140,26 +267,64 @@
         {
           "id": "3.1",
           "name": "UMN / 波茨坦 / AEI 多信使核心组",
-          "authors": ["Michael W. Coughlin", "Tim Dietrich", "Peter Pang", "Igor Andreoni"],
-          "github_orgs": ["nuclear-multimessenger-astronomy"],
-          "github_repos": ["nuclear-multimessenger-astronomy/nmma", "skyportal/skyportal"],
-          "keywords": ["NMMA kilonova machine learning", "Rubin gravitational wave counterpart"]
+          "authors": [
+            "Michael W. Coughlin",
+            "Tim Dietrich",
+            "Peter Pang",
+            "Igor Andreoni"
+          ],
+          "github_orgs": [
+            "nuclear-multimessenger-astronomy"
+          ],
+          "github_repos": [
+            "nuclear-multimessenger-astronomy/nmma",
+            "skyportal/skyportal"
+          ],
+          "keywords": [
+            "NMMA kilonova machine learning",
+            "Rubin gravitational wave counterpart"
+          ]
         },
         {
           "id": "3.2",
           "name": "欧洲千新星 SBI 合作组",
-          "authors": ["Samaya Nissanke", "Hiranya V. Peiris", "Mattia Bulla", "Nikhil Sarin", "Stephanie M. Brown"],
+          "authors": [
+            "Samaya Nissanke",
+            "Hiranya V. Peiris",
+            "Mattia Bulla",
+            "Nikhil Sarin",
+            "Stephanie M. Brown"
+          ],
           "github_orgs": [],
-          "github_repos": ["nikhil-sarin/redback"],
-          "keywords": ["kilonova simulation-based inference", "redback kilonova"]
+          "github_repos": [
+            "nikhil-sarin/redback"
+          ],
+          "keywords": [
+            "kilonova simulation-based inference",
+            "redback kilonova"
+          ]
         },
         {
           "id": "3.3",
           "name": "AGN 盘内 BBH 耀发 & 周期性 SMBBH 组（USTC / Caltech / CUNY）",
-          "authors": ["Wen Zhao", "Lei He", "Matthew J. Graham", "Mansi M. Kasliwal", "Barry McKernan", "K. E. Saavik Ford", "Zoltán Haiman"],
+          "authors": [
+            "Wen Zhao",
+            "Lei He",
+            "Matthew J. Graham",
+            "Mansi M. Kasliwal",
+            "Barry McKernan",
+            "K. E. Saavik Ford",
+            "Zoltán Haiman"
+          ],
           "github_orgs": [],
-          "github_repos": ["Lyle0831/AGN-Flares"],
-          "keywords": ["AGN flare gravitational wave ZTF", "AGN flare LSST binary black hole", "supermassive black hole binary AGN light curve"]
+          "github_repos": [
+            "Lyle0831/AGN-Flares"
+          ],
+          "keywords": [
+            "AGN flare gravitational wave ZTF",
+            "AGN flare LSST binary black hole",
+            "supermassive black hole binary AGN light curve"
+          ]
         }
       ]
     },
@@ -170,50 +335,158 @@
         {
           "id": "4.1",
           "name": "ALeRCE & 智利-哈佛 ASTROMER 组",
-          "authors": ["Francisco Förster", "Guillermo Cabrera-Vives", "Pavlos Protopapas", "Paula Sánchez-Sáez", "Cristóbal Donoso-Oliva", "Ignacio Becker"],
-          "github_orgs": ["astromer-science", "alercebroker"],
-          "github_repos": ["astromer-science/main-code", "astromer-science/multiband-astromer", "alercebroker/ATAT", "alercebroker/lc_classifier"],
-          "keywords": ["ASTROMER", "Contrastive Astromer", "ALeRCE light curve transformer"]
+          "authors": [
+            "Francisco Förster",
+            "Guillermo Cabrera-Vives",
+            "Pavlos Protopapas",
+            "Paula Sánchez-Sáez",
+            "Cristóbal Donoso-Oliva",
+            "Ignacio Becker"
+          ],
+          "github_orgs": [
+            "astromer-science",
+            "alercebroker"
+          ],
+          "github_repos": [
+            "astromer-science/main-code",
+            "astromer-science/multiband-astromer",
+            "alercebroker/ATAT",
+            "alercebroker/lc_classifier"
+          ],
+          "keywords": [
+            "ASTROMER",
+            "Contrastive Astromer",
+            "ALeRCE light curve transformer"
+          ]
         },
         {
           "id": "4.2",
           "name": "SNAD 合作组 & 高效多波段光变基础模型",
-          "authors": ["Konstantin Malanchev", "Torsha Majumder", "Emille E. O. Ishida"],
-          "github_orgs": ["snad-space"],
-          "github_repos": ["TorshaMajumder/astra", "snad-space/astra-infer"],
-          "keywords": ["READit light curve", "Astra-CLR", "SNAD ZTF anomaly"]
+          "authors": [
+            "Konstantin Malanchev",
+            "Torsha Majumder",
+            "Emille E. O. Ishida"
+          ],
+          "github_orgs": [
+            "snad-space"
+          ],
+          "github_repos": [
+            "TorshaMajumder/astra",
+            "snad-space/astra-infer"
+          ],
+          "keywords": [
+            "READit light curve",
+            "Astra-CLR",
+            "SNAD ZTF anomaly"
+          ]
         },
         {
           "id": "4.3",
           "name": "中科院国家天文台 NAOC / 司天工程（SiTian）团队",
-          "authors": ["Jifeng Liu", "Xiaoxiong Zuo", "Yang Huang", "Ali Luo", "Chenzhou Cui"],
+          "authors": [
+            "Jifeng Liu",
+            "Xiaoxiong Zuo",
+            "Yang Huang",
+            "Ali Luo",
+            "Chenzhou Cui"
+          ],
           "github_orgs": [],
           "github_repos": [],
-          "keywords": ["FALCO light curve", "SiTian foundation model light curve"]
+          "keywords": [
+            "FALCO light curve",
+            "SiTian foundation model light curve"
+          ]
         },
         {
           "id": "4.4",
           "name": "哈佛 CfA / IAIFI + UIUC / 西北 SkAI 多模态瞬变与基准组",
-          "authors": ["V. Ashley Villar", "Gautham Narayan", "Adam A. Miller", "Nabeel Rehemtulla", "Ved G. Shah", "Weijian Li"],
-          "github_orgs": ["applecider-ml", "skai-institute"],
-          "github_repos": ["skyportal/applecider", "applecider-ml/flare", "uiucsn/ORACLE", "skai-institute/StarEmbed", "LSSTDESC/parsnip", "ruiyicheng/domain-informed-lightcurve-jepa"],
-          "keywords": ["AppleCiDEr", "ORACLE-2 transient", "StarEmbed", "light curve foundation model ZTF LSST"]
+          "authors": [
+            "V. Ashley Villar",
+            "Gautham Narayan",
+            "Adam A. Miller",
+            "Nabeel Rehemtulla",
+            "Ved G. Shah",
+            "Weijian Li"
+          ],
+          "github_orgs": [
+            "applecider-ml",
+            "skai-institute"
+          ],
+          "github_repos": [
+            "skyportal/applecider",
+            "applecider-ml/flare",
+            "uiucsn/ORACLE",
+            "skai-institute/StarEmbed",
+            "LSSTDESC/parsnip",
+            "ruiyicheng/domain-informed-lightcurve-jepa"
+          ],
+          "keywords": [
+            "AppleCiDEr",
+            "ORACLE-2 transient",
+            "StarEmbed",
+            "light curve foundation model ZTF LSST"
+          ]
         },
         {
           "id": "4.5",
           "name": "Fink Broker 团队（CNRS/IN2P3 & Swinburne）",
-          "authors": ["Anaïs Möller", "Julien Peloton", "Emille E. O. Ishida"],
-          "github_orgs": ["astrolabsoftware"],
-          "github_repos": ["astrolabsoftware/fink-science", "supernnova/SuperNNova", "anaismoller/Rubin_KNe_with_Fink_LVK"],
-          "keywords": ["Fink broker LSST kilonova", "Fink broker ZTF classification"]
+          "authors": [
+            "Anaïs Möller",
+            "Julien Peloton",
+            "Emille E. O. Ishida"
+          ],
+          "github_orgs": [
+            "astrolabsoftware"
+          ],
+          "github_repos": [
+            "astrolabsoftware/fink-science",
+            "supernnova/SuperNNova",
+            "anaismoller/Rubin_KNe_with_Fink_LVK"
+          ],
+          "keywords": [
+            "Fink broker LSST kilonova",
+            "Fink broker ZTF classification"
+          ]
         },
         {
           "id": "4.6",
           "name": "LSST AGN 光变建模核心组 & Polymathic AI",
-          "authors": ["Weixiang Yu", "Gordon T. Richards", "John J. Ruan", "Shirley Ho", "François Lanusse", "Liam Parker"],
-          "github_orgs": ["LSST-AGN-Variability", "PolymathicAI"],
-          "github_repos": ["LSST-AGN-Variability/EzTaoX", "PolymathicAI/AION", "PolymathicAI/AstroCLIP"],
-          "keywords": ["EzTaoX AGN", "AION astronomy foundation model", "LSST AGN light curve machine learning"]
+          "authors": [
+            "Weixiang Yu",
+            "Gordon T. Richards",
+            "John J. Ruan",
+            "Shirley Ho",
+            "François Lanusse",
+            "Liam Parker"
+          ],
+          "github_orgs": [
+            "LSST-AGN-Variability",
+            "PolymathicAI"
+          ],
+          "github_repos": [
+            "LSST-AGN-Variability/EzTaoX",
+            "PolymathicAI/AION",
+            "PolymathicAI/AstroCLIP"
+          ],
+          "keywords": [
+            "EzTaoX AGN",
+            "AION astronomy foundation model",
+            "LSST AGN light curve machine learning"
+          ]
+        },
+        {
+          "id": "4.7",
+          "name": "新兴时域异常检测与多波段方法",
+          "authors": [
+            "Bin Yang",
+            "Ce Yu"
+          ],
+          "github_orgs": [],
+          "github_repos": [],
+          "keywords": [
+            "Matrix Product State anomaly astronomy",
+            "MPS Born machine light curve"
+          ]
         }
       ]
     }

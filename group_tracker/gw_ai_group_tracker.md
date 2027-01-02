@@ -8,12 +8,23 @@
 | 日期（JST） | 类型 | 快速跳转 |
 | :--- | :--- | :--- |
 <!-- INDEX_START -->
+| `2027-01-02` | 每周更新（+5 项） | [查看 2027-01-02](#2027-01-02) |
 | `2026-12-31` | 基础汇总 | [查看 2026-12-31](#2026-12-31) |
 <!-- INDEX_END -->
 
 ---
 
 <!-- UPDATES_START -->
+<a id="2027-01-02"></a>
+## 2027-01-02
+
+| 时间 | 方向 / 组 | 名称 | 论文与链接 | GitHub | 简要介绍 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-28 | 方向四 / 4.7 | **MPS Born Machine** | [Quantum-inspired tensor networks for incomplete multi-band surveys (arXiv:2612.45019)](https://arxiv.org/abs/2612.45019) | — | 连续特征矩阵乘积态（MPS）+ 精确 POVM 边际化处理缺波段、异方差噪声与上限数据，在近 3 亿源（Gaia DR4 / ZTF / 2026 Rubin LSST 警报 / Euclid DR1）上高效做零样本异常与稀有瞬变（TDE、SLSN-I、千新星）发现。 |
+| 2026-12-22 | 方向二 / 2.2（兼 1.4） | **LISA-Falcon** | [Distributed sequential SBI for MBHBs (arXiv:2612.37416)](https://arxiv.org/abs/2612.37416) | [lisa-falcon/falcon-mbhb-sbi](https://github.com/lisa-falcon/falcon-mbhb-sbi) / [mbhb-ns](https://github.com/lisa-falcon/mbhb-ns) | Christoph Weniger 等提出分布式截断序列 Flow Matching 推断管线，以 SVD 与特征 Token 压缩 LISA MBHB 数据，在 Radler 与 100 组注入上与嵌套采样高度一致，并扩展至 2–3 个重叠 MBHB 联合推断。 |
+| 2026-12-18 | 方向二 / 2.2（兼方向三） | **HERON (6-Harmonics)** | [How LISA can guide telescopes before massive black holes merge (arXiv:2612.29942)](https://arxiv.org/abs/2612.29942) | [asasli/heron](https://github.com/asasli/heron) | Sasli / Coughlin / Katz / Ford / McKernan / Stergioulas 等将 HERON 扩展至 6 阶谐波，并合前 6 小时 90% 天区从 316 缩至 32 deg²（Rubin 指向从 29 减至 4 个），结合 10⁶ 条模拟类星体光变评估 Argus / Rubin / NewAthena 协同寻源。 |
+| 2026-12-16 | 方向三 / 3.1（兼 4.4） | **Rubin S251112cm ToO** | [Vera C. Rubin Observatory follow-up of S251112cm (arXiv:2612.27087)](https://arxiv.org/abs/2612.27087) | — | Anand / Bulla / Andreoni / Coughlin / Narayan 等完成 Rubin 对 LVK 亚太阳质量候选体 S251112cm 的首次大视场深度后随（~800 deg²、~35% 天图、g~24.4 / i~23.6），从约 870 万 DiaObjects 筛出 ~70+9 候选体，未发现对应体并排除 45–75% 所考千新星模型。 |
+| 2026-12-16 | 方向二 / 2.2 | **HERON** | [LISA as a continuous early-warning instrument (arXiv:2612.25668)](https://arxiv.org/abs/2612.25668) | [asasli/heron](https://github.com/asasli/heron) | 结合盲匹配滤波、规范化流与去除前景双星后的 MCMC 精修，在存在银河系前景的 Sangria 类基准上单 GPU 约 10 分钟完成 MBHB 并合前定位（并合前 24h 为 48.9 deg² → 6h 为 9.9 deg²）。 |
 <!-- UPDATES_END -->
 
 <a id="2026-12-31"></a>
@@ -92,6 +103,9 @@
 | 2025-12 | **WDM Flow-Matching** | [Wavelet-domain flow-matching for gapped LISA (arXiv:2512.18290)](https://arxiv.org/abs/2512.18290) | — | WDM 小波 + CNN-Transformer + Flow Matching 解决 LISA 数据缺口导致的频域似然失效。 |
 | 2026-11 | **LISA SGWB SBI** | [Neural Separation & SBI-Guided LISA SGWB (arXiv:2611.35080)](https://arxiv.org/abs/2611.35080) | — | 神经网络分离仪器噪声与背景后用 SBI 引导精确似然采样，似然计算减少 15–60 倍。 |
 | 2026-12 | **SlotFlow-Max** | [Amortizing Source Discovery in LISA Global Fit (arXiv:2612.30837)](https://arxiv.org/abs/2612.30837) | — | 在 LISA 全局拟合中实现摊销式多源自动发现与参数初始化。 |
+| 2026-12 | **HERON** | [LISA as a continuous early-warning instrument (arXiv:2612.25668)](https://arxiv.org/abs/2612.25668) | [asasli/heron](https://github.com/asasli/heron) | 盲匹配滤波 + 规范化流 + MCMC 精修，在银河系前景下实现单 GPU 约 10 分钟 MBHB 并合前定位。 |
+| 2026-12 | **HERON (6-Harmonics)** | [How LISA can guide telescopes before massive black holes merge (arXiv:2612.29942)](https://arxiv.org/abs/2612.29942) | [asasli/heron](https://github.com/asasli/heron) | 扩展至 6 阶谐波并将并合前 6h 90% 天区缩至 32 deg²，面向 Argus / Rubin / NewAthena 协同寻源。 |
+| 2026-12 | **LISA-Falcon** | [Distributed sequential SBI for MBHBs (arXiv:2612.37416)](https://arxiv.org/abs/2612.37416) | [lisa-falcon/falcon-mbhb-sbi](https://github.com/lisa-falcon/falcon-mbhb-sbi) / [mbhb-ns](https://github.com/lisa-falcon/mbhb-ns) | 分布式截断序列 Flow Matching 推断管线（Christoph Weniger 等），支持 2–3 个重叠 MBHB 联合推断。 |
 
 #### 2.3 中国空间引力波 AI 组
 - **核心作者 / 机构**：郭宗宽, 曹周键, 王赫, 梁博, 杜明辉, 徐鹏, 胡一鸣, 韩文标（ICTP-AP / ITP-CAS / BNU / 中山大学天琴 / 上海天文台）
@@ -114,6 +128,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | 持续 | **SkyPortal / Fritz** | [SkyPortal Collaborative Time-Domain Platform](https://github.com/skyportal/skyportal) | [skyportal/skyportal](https://github.com/skyportal/skyportal) | ZTF/Rubin 多信使观测协同与候选体管理核心系统，接入多种 AI 分类器与引力波天图。 |
 | 2026-07 | **NMMA** | [nmma: Extended Bayesian Framework with ML (arXiv:2607.03045)](https://arxiv.org/abs/2607.03045) | [nuclear-multimessenger-astronomy/nmma](https://github.com/nuclear-multimessenger-astronomy/nmma) | 联合引力波、千新星、GRB 余辉与核物理物态方程的贝叶斯+机器学习代理推断标准库。 |
+| 2026-12 | **Rubin S251112cm ToO** | [Vera C. Rubin Observatory follow-up of S251112cm (arXiv:2612.27087)](https://arxiv.org/abs/2612.27087) | — | Rubin 首次大视场深度后随 GW 候选体 S251112cm（~800 deg²、g~24.4 / i~23.6），筛查约 870 万 DiaObjects 并排除 45–75% 所考千新星模型。 |
 
 #### 3.2 欧洲千新星 SBI 合作组
 - **核心作者 / 机构**：Samaya Nissanke, Hiranya V. Peiris, Mattia Bulla, Nikhil Sarin, Stephan Rosswog, Stephanie M. Brown（UvA GRAPPA / 剑桥 / 斯德哥尔摩 / 费拉拉）
@@ -189,3 +204,10 @@
 | 2024 | **AstroCLIP** | [Cross-Modal Foundation Model for Galaxies (MNRAS 2024)](https://github.com/PolymathicAI/AstroCLIP) | [PolymathicAI/AstroCLIP](https://github.com/PolymathicAI/AstroCLIP) | 自监督跨模态对比预训练对齐星系图像与光谱，支持少样本物理参数推断与检索。 |
 | 2025-10 | **AION-1** | [Omnimodal Foundation Model for Astronomy (arXiv:2510.17960)](https://arxiv.org/abs/2510.17960) | [PolymathicAI/AION](https://github.com/PolymathicAI/AION) | 300M–3.1B 参数全模态天文基础模型，在 2 亿恒星/星系/类星体多巡天数据上预训练。 |
 | 2025-11 | **EzTaoX** | [Multiband Modeling of AGN Light Curves in LSST (arXiv:2511.21479, ApJ 2026)](https://arxiv.org/abs/2511.21479) | [LSST-AGN-Variability/EzTaoX](https://github.com/LSST-AGN-Variability/EzTaoX) | 基于 JAX/tinygp 的高速多波段 AGN 随机光变与延迟建模工具，比传统工具快 10²–10⁴ 倍。 |
+
+#### 4.7 新兴时域异常检测与多波段方法
+- **核心作者 / 机构**：Bin Yang, Ce Yu
+
+| 时间 | 名称 | 论文与链接 | GitHub | 简要介绍 |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12 | **MPS Born Machine** | [Quantum-inspired tensor networks for incomplete multi-band surveys (arXiv:2612.45019)](https://arxiv.org/abs/2612.45019) | — | 连续特征矩阵乘积态（MPS）+ 精确 POVM 边际化处理缺波段与上限，覆盖 Gaia DR4 / ZTF / 2026 Rubin LSST / Euclid DR1 零样本异常与稀有瞬变发现。 |

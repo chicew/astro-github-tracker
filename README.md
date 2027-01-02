@@ -16,7 +16,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **① 每日 GitHub & 天文科研前沿** | 每天 `12:00` | [`2027-01-02`](github_tracker/reports/2027-01-02.md) | [阅读 2027-01-02 研报](github_tracker/reports/2027-01-02.md)（导读：科研模型 · `snad-space/astra-infer`） | [说明](github_tracker/README.md) · [看板](github_tracker/dashboard/index.html) |
 | **② 工作日每日 arXiv 精选** | 工作日 `12:00` | [`2026-12-31`](daily_arxiv/reports/2026-12-31.md) | [阅读 2026-12-31 精选（3 篇）](daily_arxiv/reports/2026-12-31.md) | [说明](daily_arxiv/README.md) · [看板](daily_arxiv/dashboard/index.html) |
-| **③ 每周研究大组与作者追踪** | 每周六 `13:00` | [`2026-12-31`](group_tracker/gw_ai_group_tracker.md#2026-12-31) | [查看 2026-12-31 基础汇总](group_tracker/gw_ai_group_tracker.md#2026-12-31) | [说明](group_tracker/README.md) · [主文档](group_tracker/gw_ai_group_tracker.md) |
+| **③ 每周研究大组与作者追踪** | 每周六 `13:00` | [`2027-01-02`](group_tracker/updates/2027-01-02.md) | [查看 2027-01-02 周报](group_tracker/updates/2027-01-02.md) | [说明](group_tracker/README.md) · [主文档](group_tracker/gw_ai_group_tracker.md) |
 <!-- LATEST_SUMMARY_END -->
 
 ---
@@ -84,6 +84,7 @@
 <!-- INDEX_GROUP_TRACKER_START -->
 | 时间戳（点击直达） | 类型 | 覆盖内容 | 对应文件 |
 | :--- | :--- | :--- | :--- |
+| [**`2027-01-02`**](group_tracker/updates/2027-01-02.md) (周六) | 每周增量更新 | 四大研究方向大组与作者本周新增论文 / 新开源仓库 | [独立周报](group_tracker/updates/2027-01-02.md) · [主汇总锚点](group_tracker/gw_ai_group_tracker.md#2027-01-02) |
 | [**`2026-12-31`**](group_tracker/gw_ai_group_tracker.md#2026-12-31) (周四) | 基础汇总 | 地面引力波 AI / 空间引力波 AI / 电磁对应体 / ZTF-LSST 光变与 AGN 四大方向核心大组基线 | [主汇总 #2026-12-31](group_tracker/gw_ai_group_tracker.md#2026-12-31) |
 <!-- INDEX_GROUP_TRACKER_END -->
 
